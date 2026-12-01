@@ -2,6 +2,16 @@
 
 Play-by-play record per revvel-standards. Append-only. Newest first.
 
+## 2026-12-01 — Git-Master session — Daily dev-tools scan
+
+- **Actor:** Git-Master (GitHub orchestrator)
+- **Requested by:** Audrey Evans, standing daily dev-tools scout routine (2026-11-21: track paid apps every day, check price changes, new tools, and free open-source alternatives)
+- **Role:** executed
+- **Files:** `Library/paid-tools-tracker.md`, `CHANGELOG.md`, `LEDGER.md`
+- **What was done:** Rechecked the nine official pricing pages and compared their price tokens with the 27 November copies; found Octopus Deploy's new pricing model; searched GitHub for new testing, review, CI, and security repos and read the Hacker News front page. Appended a dated section. Earlier sections are unchanged.
+- **Decisions:** Public file keeps plan names and structure only; amounts and receipts go to the private Page. This branch starts from `daily/2026-11-27` because the tracker file is not on `main` yet, so the pull request also carries the earlier scan commits. No new WR issue: the new FOSS projects are too young to build on; open WRs #9 and #10 still cover the build-our-own work.
+- **Open / handoff:** Confirm on Octopus's FAQ whether Free still caps tenants and users. Product Hunt not checked. Pull request is not self-merged.
+
 ## 2026-11-27 — Git-Master session — Daily dev-tools scan
 
 - **Actor:** Git-Master (GitHub orchestrator)

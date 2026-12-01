@@ -159,3 +159,43 @@ None of these is a reason to drop a paid tool today.
 
 - Product Hunt was not checked today.
 - Bito and cubic again returned a bot-check page to a plain download; Bito was read through a second fetch, and cubic loaded on the second try. All nine official pages were read.
+
+
+## 2026-12-01 — Daily scan (Git-Master)
+
+Changes since the 27 November 2026 entry. Official pages rechecked on 1 December 2026 (price-token compare against the 27 November copies); GitHub data pulled the same day. No scan ran on 30 November.
+
+### Tools we track
+
+| Tool | What changed since 27 Nov | Verdict |
+| --- | --- | --- |
+| mabl | No change. | Unchanged |
+| Octopus Deploy | **Pricing model changed** ("No shelfware"). The old Professional and Enterprise tiers are gone from the pricing page. Now there are two plans: **Free** (every feature included, 10 projects, 10 machines, 5 concurrent tasks) and **Platform** (flat first-year price with unlimited projects and machines; from year 2 the price is per project or machine, based on the previous year's actual adoption, with volume discounts and optional renewal caps). The Free card no longer lists tenant or user caps; not confirmed whether those caps were removed. Existing customers are told to contact their account team. | Stay on Free. Free now includes enterprise features, which makes it better for us, not worse |
+| Devin | No change. Pro, Max, and Teams list prices are the same after 30 Nov. | Unchanged |
+| Bito | No change. Team and Professional plans and their line allowance and overage are the same. | Unchanged |
+| Gitar | No pricing change. | Still do not pay a higher tier |
+| SonarCloud | No change. | Unchanged |
+| CircleCI | No change. | Unchanged |
+| cubic | No change. | Unchanged |
+| GitGuardian | No change. | Unchanged |
+
+### New FOSS to watch (all under two weeks old, not evaluated)
+
+| Project | Stars | License | Latest release | Overlaps |
+| --- | --- | --- | --- | --- |
+| [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) | 211 | AGPL-3.0 | v1.0.3 (1 Dec 2026) | Calls itself an open-source Snyk alternative (agentic ASPM). Overlaps Sonar and GitGuardian. |
+| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | 950 | MIT | v1.2.0 (30 Nov 2026) | Security reviewer for code and AI agents, including secret scanning. Overlaps GitGuardian and Sonar. |
+| [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | 178 | MIT | no release | Semgrep taint and secret-detection rules. Could plug into our existing Semgrep option. |
+| [Atribyra/crosscheck](https://github.com/Atribyra/crosscheck) | 41 | MIT | no release | AI review of agent-written PRs. Overlaps Gitar, Bito, cubic. Too small to trust yet. |
+| [Echoxiawan/Astra](https://github.com/Echoxiawan/Astra) | 114 | Apache-2.0 | v1.0.0 (23 Nov 2026) | Natural-language AI mobile UI testing. Overlaps mabl mobile. |
+
+None of these is a reason to drop a paid tool today.
+
+### Avoid
+
+- Repositories named like paid desktop apps "for Windows 10/11" with no license (for example ones posing as Windsurf Editor or JetBrains Aqua) showed up in search. These look like fake-download lures. Do not install.
+
+### Not checked
+
+- Product Hunt was not checked today. GitHub's trending page did not return a list, so GitHub search (new repos with stars) and the Hacker News front page were used instead.
+- Bito returned a bot-check page to a plain download and was read through a second fetch. All nine official pages were read.
