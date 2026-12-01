@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-01 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 1 December 2026 section to `Library/paid-tools-tracker.md`: Octopus Deploy replaced its Professional and Enterprise tiers with a Free plan that now includes every feature and a usage-based Platform plan; no change at the other eight tracked tools; five new FOSS projects to watch; a warning about fake-download repos. No amounts or account details.
+
 ## 2026-11-27 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 27 November 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier changes at the nine tracked tools since 26 November, refreshed FOSS stars and releases (Argo CD v3.6.3 is new), and new tools to watch. No amounts or account details.
