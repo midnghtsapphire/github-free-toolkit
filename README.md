@@ -54,6 +54,7 @@ Status: **Starter** means a working first version is in the repository. **Planne
 | [`repo-inventory`](cli/repo-inventory) | Repositories missing a README, license or description | Starter |
 | [`unassigned-prs`](cli/unassigned-prs) | Open pull requests with no assignee | Starter |
 | `branch-report` | Branches that look merged or abandoned (report only, never deletes) | Planned |
+| [`playwright-qa`](cli/playwright-qa) | Browser, API and accessibility checks locally and in CircleCI | Starter |
 
 One starter in each family is in the repository today. Open each tool's README for a usage example. The rest of the table is updated as each one lands.
 

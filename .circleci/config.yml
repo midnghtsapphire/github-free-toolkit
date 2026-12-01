@@ -21,7 +21,28 @@ jobs:
           command: |
             if [ -d .github/workflows ]; then echo "GitHub-hosted workflows are not used in this repository"; exit 1; fi
 
+  playwright-qa:
+    docker:
+      - image: cimg/node:22.22.0
+    steps:
+      - checkout
+      - run:
+          name: Install Playwright and Chromium
+          command: |
+            cd cli/playwright-qa
+            npm ci
+            npx playwright install --with-deps chromium
+      - run:
+          name: Run Playwright against the sample site
+          command: |
+            cd cli/playwright-qa
+            npx playwright test
+      - store_artifacts:
+          path: cli/playwright-qa/test-results
+          destination: playwright
+
 workflows:
   test:
     jobs:
       - test
+      - playwright-qa

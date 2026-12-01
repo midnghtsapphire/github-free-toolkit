@@ -6,3 +6,7 @@ node_modules/
 
 # Paid Pro Pack build output and guide sources stay out of git
 dist/
+
+# Playwright QA pack output
+cli/playwright-qa/test-results/
+cli/playwright-qa/playwright-report/
