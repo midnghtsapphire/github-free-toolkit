@@ -2,6 +2,16 @@
 
 Play-by-play record per revvel-standards. Append-only. Newest first.
 
+## 2026-12-02 — Git-Master session — Daily dev-tools scan
+
+- **Actor:** Git-Master (GitHub orchestrator)
+- **Requested by:** Audrey Evans, standing daily dev-tools scout routine
+- **Role:** executed
+- **Files:** `Library/paid-tools-tracker.md`, `CHANGELOG.md`, `LEDGER.md`
+- **What was done:** Rechecked the nine official pricing pages and compared price tokens with the 1 December copies (no changes); checked Gmail for dev-tool billing (status only here); searched GitHub for new testing, review, CI, and security repos and read the Hacker News front page. Appended a dated section; earlier sections unchanged.
+- **Decisions:** `daily/2026-12-02` starts from `daily/2026-12-01` because the tracker file is not on `main` yet. No new WR. Pull request is not self-merged.
+- **Open / handoff:** Product Hunt not checked. Consider a WR to add Ty to Python CI once a target repo is picked.
+
 ## 2026-12-01 — Playwright QA pack
 
 - **Requested by:** Audrey Evans, [WR #10](https://github.com/midnghtsapphire/github-free-toolkit/issues/10).
