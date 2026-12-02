@@ -199,3 +199,13 @@ None of these is a reason to drop a paid tool today.
 
 - Product Hunt was not checked today. GitHub's trending page did not return a list, so GitHub search (new repos with stars) and the Hacker News front page were used instead.
 - Bito returned a bot-check page to a plain download and was read through a second fetch. All nine official pages were read.
+
+## 2026-12-01 — Playwright QA pack for WR #10
+
+The [Playwright QA pack](../cli/playwright-qa/) replaces the authored browser
+smoke, HTTP API, and page accessibility checks in this mabl use case. The same
+suite runs locally or on CircleCI against a loopback sample or a site you
+configure. CircleCI can retain failure traces and screenshots. The pack uses
+no mabl account or mabl cloud credits. Your CircleCI plan still governs CI
+usage. mabl offers visual test authoring and managed self-healing. This pack
+uses tests and selectors that you maintain in Git.

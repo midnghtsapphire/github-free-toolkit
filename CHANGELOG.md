@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-01 — Playwright QA pack
+
+- Added browser smoke, API and accessibility checks, a loopback sample site, and a CircleCI job that retains failure artifacts. See [WR #10](https://github.com/midnghtsapphire/github-free-toolkit/issues/10).
+
 ## 2026-12-01 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 1 December 2026 section to `Library/paid-tools-tracker.md`: Octopus Deploy replaced its Professional and Enterprise tiers with a Free plan that now includes every feature and a usage-based Platform plan; no change at the other eight tracked tools; five new FOSS projects to watch; a warning about fake-download repos. No amounts or account details.

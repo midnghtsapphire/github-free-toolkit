@@ -2,6 +2,12 @@
 
 Play-by-play record per revvel-standards. Append-only. Newest first.
 
+## 2026-12-01 — Playwright QA pack
+
+- **Requested by:** Audrey Evans, [WR #10](https://github.com/midnghtsapphire/github-free-toolkit/issues/10).
+- **What was done:** Added a Playwright browser smoke check and API check plus an axe accessibility check, with a local sample and configurable target paths. Added a separate CircleCI job with test failure artifacts and recorded the comparison in the paid tools tracker.
+- **Open / handoff:** Verify the hosted CircleCI job and its artifacts before closing WR #10.
+
 ## 2026-12-01 — Git-Master session — Daily dev-tools scan
 
 - **Actor:** Git-Master (GitHub orchestrator)
