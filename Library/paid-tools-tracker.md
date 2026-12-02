@@ -209,3 +209,35 @@ configure. CircleCI can retain failure traces and screenshots. The pack uses
 no mabl account or mabl cloud credits. Your CircleCI plan still governs CI
 usage. mabl offers visual test authoring and managed self-healing. This pack
 uses tests and selectors that you maintain in Git.
+
+
+## 2026-12-02 — Daily scan (Git-Master)
+
+Changes since the 1 December 2026 entry. Official pages rechecked on 2 December 2026 (price-token compare against the 1 December copies); GitHub and Hacker News data pulled the same day.
+
+### Tools we track
+
+| Tool | What changed since 1 Dec | Verdict |
+| --- | --- | --- |
+| mabl | No change. | Unchanged |
+| Octopus Deploy | No change to the new Free and Platform plans. | Stay on Free |
+| Devin | No plan or price change. The pricing page now announces the SWE-2.1 model. | Unchanged |
+| Bito | No change. | Unchanged |
+| Gitar | No pricing change. | Still do not pay a higher tier |
+| SonarCloud | No change. | Unchanged |
+| CircleCI | No change. | Unchanged |
+| cubic | No change. | Unchanged |
+| GitGuardian | No change. | Unchanged |
+
+Subscription status (no amounts here; details on the private Page): one AI assistant subscription billed through an app store was suspended after a declined payment. No new paid dev-tool vendor found.
+
+### New and trending (FOSS)
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [astral-sh/ty](https://astral.sh/blog/ty-1.0) | Fast Python type checker and language server; 1.0 released, top of Hacker News | — | Open source (Astral) | Free check to add to Python CI beside Sonar |
+| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | Security reviewer for code and AI agents | 967 | MIT | Created after 18 Nov; still watching, too young to rely on |
+| [Developing-Gamer/agent-sim](https://github.com/Developing-Gamer/agent-sim) | iOS simulators for AI agents on Linux VMs, no GPU | 682 | Apache-2.0 | Possible mobile-testing lane; very new |
+| [libracoder/kiri-forge](https://github.com/libracoder/kiri-forge) | Container image builder for Dockerfiles | 53 | Apache-2.0 | Watch only |
+
+No new WR issue: nothing is mature enough to build on yet; WRs #9 and #10 still cover the build-our-own work. Product Hunt not checked.

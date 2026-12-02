@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-02 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 2 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the nine tracked tools; Devin announces SWE-2.1; Ty 1.0 and three young FOSS projects to watch. No amounts or account details.
+
 ## 2026-12-01 — Playwright QA pack
 
 - Added browser smoke, API and accessibility checks, a loopback sample site, and a CircleCI job that retains failure artifacts. See [WR #10](https://github.com/midnghtsapphire/github-free-toolkit/issues/10).
