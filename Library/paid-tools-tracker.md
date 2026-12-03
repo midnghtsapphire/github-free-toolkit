@@ -241,3 +241,38 @@ Subscription status (no amounts here; details on the private Page): one AI assis
 | [libracoder/kiri-forge](https://github.com/libracoder/kiri-forge) | Container image builder for Dockerfiles | 53 | Apache-2.0 | Watch only |
 
 No new WR issue: nothing is mature enough to build on yet; WRs #9 and #10 still cover the build-our-own work. Product Hunt not checked.
+
+## 2026-12-03 — Daily scan (Git-Master)
+
+Changes since the 2 December 2026 entry. Official pages rechecked on 3 December 2026 (price-token compare against the 2 December copies, then a read of the page text); GitHub, Hacker News and the Product Hunt feed checked the same day.
+
+### Tools we track
+
+| Tool | What changed since 2 Dec | Verdict |
+| --- | --- | --- |
+| mabl | No change. | Unchanged |
+| Octopus Deploy | No change. | Stay on Free |
+| Devin | Pricing page redesigned (Teams now shown first; the SWE-2.1 banner is gone; "Free SWE-2" now reads "Free SWE model"). Plans and prices are the same. | Unchanged |
+| Bito | No pricing change. The page banner now promotes new research on coding-model cost and quality. | Unchanged |
+| Gitar | No change. | Still do not pay a higher tier |
+| SonarCloud | No change. | Unchanged |
+| CircleCI | No change. | Unchanged |
+| cubic | No change. | Unchanged |
+| GitGuardian | No change. | Unchanged |
+
+Subscription status (no amounts here; details on the private Page): the AI platform she already uses posted usual top-up receipts and credited back a small refund for background charges it should not have billed in November. An AI browser-assistant subscription she already had failed to renew a second time. No new paid dev-tool vendor found.
+
+### New and trending (FOSS)
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [astral-sh/ty](https://github.com/astral-sh/ty) | Python type checker; 1.1.0 released 3 Dec | 20,472 | MIT | Still the best free Python check to add beside Sonar |
+| [RobustaStudio/semsec](https://github.com/RobustaStudio/semsec) | 146 Semgrep taint-tracking and secret-detection rules | 184 | MIT | Free SAST rule pack; no release yet, created 25 Nov. Watch |
+| [itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet) | Turns AGENTS.md / CLAUDE.md / SKILL.md guardrails into checks that always give the same result | 377 | MIT | v0.1.5; could enforce revvel-standards rules for bots. Watch |
+| [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) | Markdown project board for teams that work with coding agents | 792 | Apache-2.0 | v1.0.0; compare with GitHub Projects before using |
+| [PenglinChina/footgun-guard](https://github.com/PenglinChina/footgun-guard) | Guard list of 72 cross-language mistakes AI coding agents often make | 77 | MIT | v0.1.0; watch only |
+| [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) | Security reviewer for code and AI agents (from 2 Dec list) | 986 | MIT | v1.2.1 on 2 Dec; still young |
+
+Hacker News: nothing new on dev-tool pricing; the main topic was the NSA post-quantum advisory and Cloudflare's post-quantum plan. Product Hunt homepage refused the fetch; its feed had no relevant dev-tool launch.
+
+No new WR issue: nothing is mature enough to build on yet; WRs #9 and #10 still cover the build-our-own work.
