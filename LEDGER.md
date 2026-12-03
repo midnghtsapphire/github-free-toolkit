@@ -2,6 +2,16 @@
 
 Play-by-play record per revvel-standards. Append-only. Newest first.
 
+## 2026-12-03 — Git-Master session — Daily dev-tools scan
+
+- **Actor:** Git-Master (GitHub orchestrator)
+- **Requested by:** Audrey Evans, standing daily dev-tools scout routine
+- **Role:** executed
+- **Files:** `Library/paid-tools-tracker.md`, `CHANGELOG.md`, `LEDGER.md`
+- **What was done:** Rechecked the nine official pricing pages and compared price tokens with the 2 December copies (no changes), then read the Devin and Bito page text, which changed layout only; checked Gmail for dev-tool billing (status only here); searched GitHub for new testing, review, CI, security and coding-agent repos; read the Hacker News front page and the Product Hunt feed. Appended a dated section; earlier sections unchanged.
+- **Decisions:** `daily/2026-12-03` starts from `daily/2026-12-02` because the tracker file is not on `main` yet. No new WR. Pull request is not self-merged.
+- **Open / handoff:** Product Hunt homepage refuses fetches (feed used instead). Consider a WR to add Ty to Python CI once a target repo is picked; recheck semsec once it has a release.
+
 ## 2026-12-02 — Git-Master session — Daily dev-tools scan
 
 - **Actor:** Git-Master (GitHub orchestrator)
