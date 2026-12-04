@@ -2,6 +2,16 @@
 
 Play-by-play record per revvel-standards. Append-only. Newest first.
 
+## 2026-12-04 — Git-Master session — Daily dev-tools scan
+
+- **Actor:** Git-Master (GitHub orchestrator)
+- **Requested by:** Audrey Evans, standing daily dev-tools scout routine
+- **Role:** executed
+- **Files:** `Library/paid-tools-tracker.md`, `CHANGELOG.md`, `LEDGER.md`
+- **What was done:** Rechecked the nine official pricing pages and compared price tokens with the 3 December copies (no changes), then read the changed page text (Octopus language picker, Sonar banner; layout only). Bito first served a bot-check page; a retry got the full page. Checked Gmail for dev-tool billing (status only here), new releases of the FOSS alternatives, GitHub search and trending, the Hacker News front page and the Product Hunt feed. Appended a dated section; earlier sections unchanged.
+- **Decisions:** `daily/2026-12-04` starts from `daily/2026-12-03` because the tracker file is not on `main` yet. No new WR. Pull request is not self-merged.
+- **Open / handoff:** Pin PR-Agent v0.51.0 when WR #9 is built. The box's /workspace disk is full, so today's working files are in /tmp (rebuildable).
+
 ## 2026-12-03 — Git-Master session — Daily dev-tools scan
 
 - **Actor:** Git-Master (GitHub orchestrator)
