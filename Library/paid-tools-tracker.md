@@ -276,3 +276,49 @@ Subscription status (no amounts here; details on the private Page): the AI platf
 Hacker News: nothing new on dev-tool pricing; the main topic was the NSA post-quantum advisory and Cloudflare's post-quantum plan. Product Hunt homepage refused the fetch; its feed had no relevant dev-tool launch.
 
 No new WR issue: nothing is mature enough to build on yet; WRs #9 and #10 still cover the build-our-own work.
+
+## 2026-12-04 — Daily scan (Git-Master)
+
+Changes since the 3 December 2026 entry. Official pages rechecked on 4 December 2026 (price-token compare against the 3 December copies, then a read of the page text); GitHub, Hacker News and the Product Hunt feed checked the same day.
+
+### Tools we track
+
+| Tool | What changed since 3 Dec | Verdict |
+| --- | --- | --- |
+| mabl | No change. | Unchanged |
+| Octopus Deploy | No pricing change (site added a language and theme picker only). | Stay on Free |
+| Devin | No change. | Unchanged |
+| Bito | No change (first fetch hit a bot-check page; a retry got the full page, same prices). | Unchanged |
+| Gitar | No change. | Still do not pay a higher tier |
+| SonarCloud | No pricing change. The site banner now points to the NSA post-quantum advisory instead of its developer survey. | Unchanged |
+| CircleCI | No change. | Unchanged |
+| cubic | No change. | Unchanged |
+| GitGuardian | No change. | Unchanged |
+
+Subscription status (no amounts here; details on the private Page): two AI assistant subscriptions she already had (a browser assistant and a chat assistant) failed to renew again. The cloud billing account behind a GPU project is still past due, with a new suspension warning. A video-ad tool plan she chose on 3 December is now active; it is not a dev tool. No new paid dev-tool vendor found.
+
+### FOSS alternatives in the table: new releases
+
+| Project | Release | Note |
+| --- | --- | --- |
+| [PR-Agent](https://github.com/The-PR-Agent/pr-agent) | v0.51.0 (30 Nov), 16,869 stars, MIT | Pin this version for WR #9 |
+| [Playwright](https://github.com/microsoft/playwright) | v1.65.2 (1 Dec), 101,779 stars, Apache-2.0 | Patch release; the WR #10 pack can take it |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | v1.48.0 (2 Dec), 94,883 stars, MIT | Still the closest free Devin-style agent |
+| [Semgrep](https://github.com/semgrep/semgrep) | v1.188.0 (2 Dec), 18,189 stars, LGPL-2.1 | Routine release |
+| [Qlty](https://github.com/qltysh/qlty) | v0.677.0 (2 Dec), 3,244 stars, Business Source License | Routine release |
+| [Argo CD](https://github.com/argoproj/argo-cd) | v3.6.4 (2 Dec), 24,751 stars, Apache-2.0 | Routine release |
+
+Watch list from 3 December: no real change (Ty 1.1.0, semsec still no release, ratchet v0.1.5, clara v1.0.0, footgun-guard v0.1.0, safe-anything v1.2.1, now 999 stars).
+
+### New and trending
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [kasonye/browser-pilot](https://github.com/kasonye/browser-pilot) | Browser QA engine and MCP server for coding agents, built on the Chrome DevTools Protocol | 160 | MIT | Created 2 Dec, no release. Watch only |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents (trending today) | 60,508 | Apache-2.0 | v1.15.0 (2 Dec). Mature, free browser debugging for agents; complements Playwright, does not replace mabl |
+| [Infisical/infisical](https://github.com/Infisical/infisical) | Open-source secrets, certificates and access platform (trending today) | 31,196 | Mostly MIT, with some enterprise code under a separate license | A secrets manager, not a leak scanner; keep GitGuardian Starter plus Gitleaks |
+| Rex (Superlogical) | Terminal and multiplexer that keeps long agent sessions running across devices; out of beta 3 Dec | — | Closed source | Not a fit for our free toolkit |
+
+Hacker News: no dev-tool pricing news. One thread with 301 points describes a Google Cloud AI budget alert that fired 10 hours late and left a large bill. Treat cloud budget alerts as slow, and keep the past-due GPU project switched off. Product Hunt feed: "AI Mobile Testing" (QA agents for app releases) and "sploithound" (spots fake exploits and malware in GitHub repos) are paid or unproven; watch only.
+
+No new WR issue: nothing is mature enough to build on yet; WRs #9 and #10 still cover the build-our-own work.

@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-04 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 4 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the nine tracked tools; new releases of PR-Agent, Playwright, OpenHands, Semgrep, Qlty and Argo CD; chrome-devtools-mcp and browser-pilot to watch. No amounts or account details.
+
 ## 2026-12-03 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 3 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the nine tracked tools (Devin redesigned its pricing page only); Ty 1.1.0 plus a Semgrep rule pack and agent-guardrail tools to watch. No amounts or account details.
