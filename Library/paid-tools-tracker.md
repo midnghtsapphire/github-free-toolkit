@@ -322,3 +322,43 @@ Watch list from 3 December: no real change (Ty 1.1.0, semsec still no release, r
 Hacker News: no dev-tool pricing news. One thread with 301 points describes a Google Cloud AI budget alert that fired 10 hours late and left a large bill. Treat cloud budget alerts as slow, and keep the past-due GPU project switched off. Product Hunt feed: "AI Mobile Testing" (QA agents for app releases) and "sploithound" (spots fake exploits and malware in GitHub repos) are paid or unproven; watch only.
 
 No new WR issue: nothing is mature enough to build on yet; WRs #9 and #10 still cover the build-our-own work.
+
+## 2026-12-10 — Daily scan (Git-Master)
+
+Changes since the 4 December 2026 entry (no scans ran 5–9 December). Official pages rechecked on 10 December 2026 (price-token compare against the 4 December copies, then a read of the changed page text); GitHub releases, GitHub search and the Hacker News front page checked the same day.
+
+### Tools we track
+
+| Tool | What changed since 4 Dec | Verdict |
+| --- | --- | --- |
+| mabl | Prices unchanged. The pricing intro now says plans are credit-based and include unlimited local runs, CI runs and cloud concurrency at no extra cost; a "Docs for AI agents" link was added. | Unchanged; keep using free local runs |
+| Octopus Deploy | **Free tier counting changed in our favour.** Free is still 10 projects, 10 machines and 5 concurrent tasks, but a "machine" is now only a registered Tentacle or SSH target: Kubernetes and other cloud targets no longer count toward the 10. Platform pricing is unchanged; the FAQ was rewritten (Budget Protection is now trademarked). | Stay on Free; Kubernetes and cloud targets are now uncapped there |
+| Devin | No pricing change. The site menu now lists more products (Desktop, CLI, Mobile, Review, Oncall, Apps, Outposts, Windows and macOS VMs). | Unchanged |
+| Bito | No change. | Unchanged |
+| Gitar | No change (footer renamed SonarSource to Sonar). | Still do not pay a higher tier |
+| SonarCloud | No pricing change. Adds an "EU or US data region" line; footer renamed to Sonar. | Unchanged |
+| CircleCI | No price change. The feature table now shows single sign-on on the middle (Performance) plan as well as the top plan. | Unchanged |
+| cubic | No pricing-page change. | Unchanged (see subscription status) |
+| GitGuardian | No pricing change (adds a "Buy on" marketplace link). | Unchanged |
+
+Subscription status (no amounts here; details on the private Page): the cubic renewal charge failed, and a serverless Postgres plan's invoice failed too. A second cloud project on the past-due cloud billing account got a suspension warning. Two AI assistant subscriptions from earlier entries: one renewed after its failures, the other got a final notice. An older secrets-manager invoice is still open. No new paid dev-tool vendor found; a project-tracking suite invoice was paid (already in use).
+
+### FOSS alternatives in the table: new releases
+
+| Project | Release | Note |
+| --- | --- | --- |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | v1.52.0 (10 Dec), 95,295 stars, MIT | Four minor releases since 2 Dec; still the closest free Devin-style agent |
+| [Semgrep](https://github.com/semgrep/semgrep) | v1.189.0 (9 Dec), 18,283 stars, LGPL-2.1 | Routine release |
+| [Qlty](https://github.com/qltysh/qlty) | v0.680.0 (9 Dec), 3,245 stars, Business Source License | Routine release |
+| [Argo CD](https://github.com/argoproj/argo-cd) | v3.6.6 (10 Dec), 24,793 stars, Apache-2.0 | Patch releases |
+| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | v1.16.0 (9 Dec), 63,264 stars, Apache-2.0 | Free browser debugging for agents; complements Playwright |
+
+No new release: PR-Agent (still v0.51.0, pin for WR #9), Playwright (v1.65.2), Gitleaks (v8.30.1). browser-pilot is at 165 stars with no release; watch only.
+
+### New and trending
+
+GitHub search (repos created since 5 Dec with 100+ stars in testing, code review, CI/CD, security scanning and coding agents) found nothing that matches a tool we pay for. Closest: [DrCintas/quantum-safe](https://github.com/DrCintas/quantum-safe) (313 stars, MIT), an agent skill for post-quantum crypto migration; watch only.
+
+Hacker News, dev-tool items: HashiCorp disclosed unauthorized access to HCP Terraform (rotate HCP tokens if any bot uses it); GitHub Sponsors had a fee bug that took a full donation as a fee (check Sponsors payouts if we turn it on); Google AI Ultra plans now work in some third-party coding agents; Hetzner threatened to lock out Better Stack (a reminder to keep backups off a single host). None changes what we pay for.
+
+No new WR issue: nothing new is mature enough to build on; WRs #9 and #10 still cover the build-our-own work.
