@@ -2,6 +2,15 @@
 
 Play-by-play record per revvel-standards. Append-only. Newest first.
 
+## 2026-12-11 — Playwright QA pack pinned to v1.66.0
+
+- **Requested by:** Audrey Evans, [issue #10](https://github.com/midnghtsapphire/github-free-toolkit/issues/10). The 11 December scan said to pin Playwright v1.66.0.
+- **Role:** executed
+- **Files:** `cli/playwright-qa/package.json`, `cli/playwright-qa/package-lock.json`, `cli/playwright-qa/README.md`, `cli/playwright-qa/test/pin.test.js`, `CHANGELOG.md`, `LEDGER.md`, `Library/paid-tools-tracker.md`
+- **What was done:** Moved the QA pack from `@playwright/test` 1.65.2 to 1.66.0 and locked that version. The sample checks and the CircleCI `playwright-qa` job are the same job; `npm ci` now installs 1.66.0.
+- **Decisions:** The pin is the version named in the 11 December tracker note. `@axe-core/playwright` stays at 4.14.1. Earlier tracker sections are unchanged.
+- **Open / handoff:** Issue #10 stays open until a hosted CircleCI run of this pin is confirmed. Comparing the pack with mabl, and any decision to stop using mabl, stays with Audrey.
+
 ## 2026-12-11 — Git-Master session — Daily dev-tools scan
 
 - **Actor:** Git-Master (GitHub orchestrator)

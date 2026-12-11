@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-11 — Playwright QA pack pinned to v1.66.0
+
+- `cli/playwright-qa` now installs `@playwright/test` 1.66.0 (Apache-2.0). The browser smoke, API, and accessibility checks are unchanged. See [issue #10](https://github.com/midnghtsapphire/github-free-toolkit/issues/10).
+
 ## 2026-12-11 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 11 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the nine tracked tools; Neon pricing added to the scan as a baseline; Playwright v1.66.0 and OpenHands v1.53.0 released; tear (model-based testing) and git-mq added to watch. No amounts or account details.
