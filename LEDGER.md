@@ -2,6 +2,26 @@
 
 Play-by-play record per revvel-standards. Append-only. Newest first.
 
+## 2026-12-11 — Git-Master session — Daily dev-tools scan
+
+- **Actor:** Git-Master (GitHub orchestrator)
+- **Requested by:** Audrey Evans, standing daily dev-tools scout routine
+- **Role:** executed
+- **Files:** `Library/paid-tools-tracker.md`, `CHANGELOG.md`, `LEDGER.md`
+- **What was done:** Rechecked the nine official pricing pages plus Neon (new baseline), read the changed text, checked Gmail for dev-tool billing (status only here), the latest releases of the FOSS alternatives with `gh api`, GitHub search for new repos, and the Hacker News front page. Appended a dated section; earlier sections unchanged.
+- **Decisions:** `daily/2026-12-11` starts from `daily/2026-12-10` (same pattern as earlier days; the tracker file is not on `main` yet). This branch is stacked on PR #17 because both append to the end of the same file; merge PR #17 first. No new WR. Pull request is not self-merged.
+- **Open / handoff:** Pin Playwright v1.66.0 for WR #10 and PR-Agent v0.51.0 for WR #9. Working files are in /workspace/devtools-scout-20261211 (rebuildable).
+
+## 2026-12-10 — Git-Master session — Daily dev-tools scan
+
+- **Actor:** Git-Master (GitHub orchestrator)
+- **Requested by:** Audrey Evans, standing daily dev-tools scout routine
+- **Role:** executed
+- **Files:** `Library/paid-tools-tracker.md`, `CHANGELOG.md`, `LEDGER.md`
+- **What was done:** Rechecked the nine official pricing pages against the 4 December copies and read the changed text (Octopus Free tier machine definition, mabl intro, CircleCI SSO row, Devin menu, Sonar region line). Checked Gmail for dev-tool billing (status only here), the latest releases of the FOSS alternatives with `gh api`, GitHub search for new repos, and the Hacker News front page. Appended a dated section; earlier sections unchanged.
+- **Decisions:** `daily/2026-12-10` starts from `daily/2026-12-04` (the last daily branch; the tracker file is not on `main` yet). No scans ran 5–9 December, so this entry covers the gap. No new WR. Pull request is not self-merged.
+- **Open / handoff:** Pin PR-Agent v0.51.0 when WR #9 is built. Working files are in /tmp/devtools-scout-20261210 (rebuildable).
+
 ## 2026-12-04 — Git-Master session — Daily dev-tools scan
 
 - **Actor:** Git-Master (GitHub orchestrator)

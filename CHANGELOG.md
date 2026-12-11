@@ -2,6 +2,14 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-11 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 11 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the nine tracked tools; Neon pricing added to the scan as a baseline; Playwright v1.66.0 and OpenHands v1.53.0 released; tear (model-based testing) and git-mq added to watch. No amounts or account details.
+
+## 2026-12-10 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 10 December 2026 section to `Library/paid-tools-tracker.md`: Octopus Free no longer counts Kubernetes and cloud targets toward its 10 machines; mabl now states unlimited local and CI runs on its credit-based plans; CircleCI shows SSO on its middle plan; other tracked tools unchanged. New releases of OpenHands, Semgrep, Qlty, Argo CD and chrome-devtools-mcp. No amounts or account details.
+
 ## 2026-12-04 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 4 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the nine tracked tools; new releases of PR-Agent, Playwright, OpenHands, Semgrep, Qlty and Argo CD; chrome-devtools-mcp and browser-pilot to watch. No amounts or account details.
