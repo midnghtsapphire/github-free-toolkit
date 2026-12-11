@@ -2,6 +2,8 @@
 
 Run a Chromium browser smoke test, an HTTP API check, and an axe accessibility scan. The included sample runs on loopback and needs no account or credentials.
 
+Pinned to `@playwright/test` 1.66.0 and `@axe-core/playwright` 4.14.1.
+
 ## Local sample
 
 From the toolkit repository root:

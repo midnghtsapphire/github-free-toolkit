@@ -395,3 +395,9 @@ No new release: PR-Agent (still v0.51.0, pin for WR #9), Gitleaks (v8.30.1), Sem
 Hacker News, dev-tool items: "GitLab pushes a prompt injection to every instance" (727 points) is a reminder that AI review bots read untrusted text in pull requests and issues; keep review bots read-only and never let them run commands from PR text. HashiCorp still had no update on its HCP breach after 44 hours; rotate HCP tokens if any bot uses them.
 
 No new WR issue: nothing new is mature enough to build on; WRs #9 and #10 still cover the build-our-own work.
+
+## 2026-12-11 — Playwright QA pack pinned to v1.66.0 (issue #10)
+
+The [Playwright QA pack](../cli/playwright-qa/) is now pinned to `@playwright/test` 1.66.0 (Apache-2.0), the release named in the 11 December scan. `@axe-core/playwright` stays at 4.14.1. The same three checks (browser smoke, HTTP API, axe WCAG 2.0 and 2.1 A/AA) still run locally and in the CircleCI `playwright-qa` job, against the loopback sample or a site set with `QA_BASE_URL`.
+
+Compared with mabl: this pack still needs no mabl account and spends no mabl cloud credits. mabl still offers visual test authoring and managed self-healing; this pack uses tests kept in Git. The 10 December pricing note (unlimited local and CI runs on credit-based plans) is unchanged. Whether that is enough to stop using mabl stays with Audrey. This note does not cancel a plan.
