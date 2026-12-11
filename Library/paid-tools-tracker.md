@@ -362,3 +362,36 @@ GitHub search (repos created since 5 Dec with 100+ stars in testing, code review
 Hacker News, dev-tool items: HashiCorp disclosed unauthorized access to HCP Terraform (rotate HCP tokens if any bot uses it); GitHub Sponsors had a fee bug that took a full donation as a fee (check Sponsors payouts if we turn it on); Google AI Ultra plans now work in some third-party coding agents; Hetzner threatened to lock out Better Stack (a reminder to keep backups off a single host). None changes what we pay for.
 
 No new WR issue: nothing new is mature enough to build on; WRs #9 and #10 still cover the build-our-own work.
+
+## 2026-12-11 — Daily scan (Git-Master)
+
+Official pages rechecked on 11 December 2026 (price-token compare and a read of the changed page text); GitHub releases, GitHub search and the Hacker News front page checked the same day. Neon's pricing page is now in the scan list too.
+
+### Tools we track
+
+| Tool | What changed since 10 Dec | Verdict |
+| --- | --- | --- |
+| mabl, Octopus Deploy, Devin, Bito, Gitar, SonarCloud, CircleCI, cubic, GitGuardian | No price, free-tier or page change beyond what the 10 December entry already lists | Unchanged |
+| Neon (added to the scan) | Pricing page read as a baseline: Free plan is permanent with up to 100 projects, each with 100 CU-hours a month and scale to zero; Launch and Scale are usage-based per CU-hour and GB-month | Baseline only; compare from tomorrow |
+
+Subscription status (no amounts here; details on the private Page): the cubic renewal that failed earlier is now paid. One AI assistant subscription renewed on its backup payment method. **New:** a monthly container-platform team plan was started on 11 December. A consumer AI chat subscription sent a final payment reminder.
+
+### FOSS alternatives in the table: new releases
+
+| Project | Release | Note |
+| --- | --- | --- |
+| [Playwright](https://github.com/microsoft/playwright) | v1.66.0 (10 Dec), Apache-2.0 | Retries can now depend on the error message (for example, retry only crashed workers). Pin this for WR #10 |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | v1.53.0 (10 Dec, evening), MIT | Routine release; still the closest free Devin-style agent |
+
+No new release: PR-Agent (still v0.51.0, pin for WR #9), Gitleaks (v8.30.1), Semgrep (v1.189.0), Argo CD (v3.6.6), chrome-devtools-mcp (v1.16.0). browser-pilot still has no release.
+
+### New and trending
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [anomalyco/tear](https://github.com/anomalyco/tear) | Deterministic simulation, model-based and property-based testing for TypeScript, Rust and Swift; drives the real app, shrinks failures and gives a replay token | 1,367 | MIT | Created 10 Dec, v0.3.1. Finds race and state bugs that browser tests miss; complements Playwright, does not replace mabl. Watch, try once it passes v1 |
+| [stefanpenner/git-mq](https://github.com/stefanpenner/git-mq) | Local pull requests, stacked worktrees and a merge queue kept in Git refs, for coding agents | 85 | MIT | Created 8 Dec, no release. A free merge-queue idea; watch only |
+
+Hacker News, dev-tool items: "GitLab pushes a prompt injection to every instance" (727 points) is a reminder that AI review bots read untrusted text in pull requests and issues; keep review bots read-only and never let them run commands from PR text. HashiCorp still had no update on its HCP breach after 44 hours; rotate HCP tokens if any bot uses them.
+
+No new WR issue: nothing new is mature enough to build on; WRs #9 and #10 still cover the build-our-own work.
