@@ -2,6 +2,15 @@
 
 Play-by-play record per revvel-standards. Append-only. Newest first.
 
+## 2026-12-11 — Comment-only PR-Agent job on CircleCI
+
+- **Requested by:** Audrey Evans, [issue #9](https://github.com/midnghtsapphire/github-free-toolkit/issues/9). The 11 December scan said to pin PR-Agent v0.51.0.
+- **Role:** executed
+- **Files:** `ci/pr-agent/`, `.circleci/config.yml`, `README.md`, `CHANGELOG.md`, `LEDGER.md`, `Library/paid-tools-tracker.md`
+- **What was done:** Added a CircleCI job that runs PR-Agent 0.51.0 as a comment-only reviewer. The review lane is OpenRouter `anthropic/claude-opus-4.8`, then `deepseek/deepseek-r1`. Repository settings cannot change the model or turn on approval. A local sandbox test posts that comment-only review request. The live model call runs only when `OPENROUTER__KEY` and `GITHUB__USER_TOKEN` are present in the job.
+- **Decisions:** No auto-approve and no auto-merge. No secrets in the repo. This is not yet a reason to drop Bito, cubic, or Gitar: it is a comment-only backup, and a person still approves before merge. Whether one paid reviewer can be cut stays with Audrey.
+- **Open / handoff:** Add the two environment variables on the CircleCI project, then run the job against a sandbox pull request and read the comment before closing issue #9.
+
 ## 2026-12-11 — Playwright QA pack pinned to v1.66.0
 
 - **Requested by:** Audrey Evans, [issue #10](https://github.com/midnghtsapphire/github-free-toolkit/issues/10). The 11 December scan said to pin Playwright v1.66.0.

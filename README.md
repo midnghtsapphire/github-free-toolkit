@@ -73,6 +73,8 @@ npm test            # runs every tool's tests locally, no network or credentials
 | Find repositories missing a README, license or description | `node cli/repo-inventory/bin/repo-inventory.js --public-only` |
 | Score a repository's health (MCP server, over stdio) | see [`mcp/repo-health`](mcp/repo-health) |
 | Check pull requests for an assignee and a description | see [`actions/pr-hygiene-check`](actions/pr-hygiene-check) |
+| Run the browser, API, and accessibility pack | `cd cli/playwright-qa && npx playwright test` |
+| Comment-only pull request review in CircleCI | see [`ci/pr-agent`](ci/pr-agent) |
 
 ## Support / Pro Pack
 
