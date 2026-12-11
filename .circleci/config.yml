@@ -41,8 +41,41 @@ jobs:
           path: cli/playwright-qa/test-results
           destination: playwright
 
+  # Comment-only pull request review. Skips when OPENROUTER__KEY or
+  # GITHUB__USER_TOKEN is unset, so the other jobs still run. Does not approve
+  # or merge. Keys stay in CircleCI project environment variables.
+  pr-agent-review:
+    docker:
+      - image: cimg/node:22.22.0
+    steps:
+      - checkout
+      - run:
+          name: Check the comment-only review plan
+          command: node ci/pr-agent/run.js --check
+      - run:
+          name: Install PR-Agent 0.51.0 and post a review comment
+          command: |
+            if [ -z "$OPENROUTER__KEY" ] && [ -z "$OPENROUTER_KEY" ]; then
+              echo "No OpenRouter key in the job environment. Skipping the live review."
+              exit 0
+            fi
+            if [ -z "$GITHUB__USER_TOKEN" ]; then
+              echo "GITHUB__USER_TOKEN is not set. Skipping the live review."
+              exit 0
+            fi
+            if python3 -m venv "$HOME/pr-agent-venv" 2>/dev/null; then
+              "$HOME/pr-agent-venv/bin/pip" install --disable-pip-version-check 'pr-agent[github]==0.51.0'
+              export PATH="$HOME/pr-agent-venv/bin:$PATH"
+            else
+              python3 -m pip install --disable-pip-version-check --target "$HOME/pr-agent-py" 'pr-agent[github]==0.51.0'
+              export PYTHONPATH="$HOME/pr-agent-py${PYTHONPATH:+:$PYTHONPATH}"
+              export PATH="$HOME/pr-agent-py/bin:$PATH"
+            fi
+            node ci/pr-agent/run.js
+
 workflows:
   test:
     jobs:
       - test
       - playwright-qa
+      - pr-agent-review

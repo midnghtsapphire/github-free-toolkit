@@ -401,3 +401,9 @@ No new WR issue: nothing new is mature enough to build on; WRs #9 and #10 still 
 The [Playwright QA pack](../cli/playwright-qa/) is now pinned to `@playwright/test` 1.66.0 (Apache-2.0), the release named in the 11 December scan. `@axe-core/playwright` stays at 4.14.1. The same three checks (browser smoke, HTTP API, axe WCAG 2.0 and 2.1 A/AA) still run locally and in the CircleCI `playwright-qa` job, against the loopback sample or a site set with `QA_BASE_URL`.
 
 Compared with mabl: this pack still needs no mabl account and spends no mabl cloud credits. mabl still offers visual test authoring and managed self-healing; this pack uses tests kept in Git. The 10 December pricing note (unlimited local and CI runs on credit-based plans) is unchanged. Whether that is enough to stop using mabl stays with Audrey. This note does not cancel a plan.
+
+## 2026-12-11 — Comment-only PR-Agent job for issue #9
+
+`ci/pr-agent/` runs PR-Agent 0.51.0 (MIT) in CircleCI, not as a GitHub-hosted Action. The review lane is OpenRouter `anthropic/claude-opus-4.8` with fallback `deepseek/deepseek-r1` (the review profile: a different model from the coding lane, and not a Sonnet model). Auto-approval and auto-merge stay off. A pull request cannot turn them on through a settings file. Keys stay in CircleCI environment variables.
+
+Is it good enough to cut one overlapping paid reviewer? Not on this evidence. It is a comment-only backup while Gitar's automatic reviews are paused. Bito, cubic, and Gitar still cover the same pull requests with their own apps, and a person still has to approve before merge. Audrey decides whether to drop one after she reads a live review from this job. This note does not cancel a plan.

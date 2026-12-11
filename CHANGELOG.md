@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-11 — Comment-only PR-Agent job on CircleCI
+
+- Added `ci/pr-agent`, pinned to PR-Agent 0.51.0 (MIT). The CircleCI job posts a review comment on a pull request and does not approve or merge. The model lane is OpenRouter `anthropic/claude-opus-4.8` with fallback `deepseek/deepseek-r1`. Keys stay in CircleCI environment variables. See [issue #9](https://github.com/midnghtsapphire/github-free-toolkit/issues/9).
+
 ## 2026-12-11 — Playwright QA pack pinned to v1.66.0
 
 - `cli/playwright-qa` now installs `@playwright/test` 1.66.0 (Apache-2.0). The browser smoke, API, and accessibility checks are unchanged. See [issue #10](https://github.com/midnghtsapphire/github-free-toolkit/issues/10).
