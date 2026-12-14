@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-14 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 14 December 2026 section to `Library/paid-tools-tracker.md`: Gitar's open-source free plan now excludes commercial projects (paid plans unchanged); no other pricing or free-tier change at the tracked tools; OpenHands v1.54.0 released; cnp-review, junit-triage and kev-deadline-check added to watch. No amounts or account details.
+
 ## 2026-12-11 — Comment-only PR-Agent job on CircleCI
 
 - Added `ci/pr-agent`, pinned to PR-Agent 0.51.0 (MIT). The CircleCI job posts a review comment on a pull request and does not approve or merge. The model lane is OpenRouter `anthropic/claude-opus-4.8` with fallback `deepseek/deepseek-r1`. Keys stay in CircleCI environment variables. See [issue #9](https://github.com/midnghtsapphire/github-free-toolkit/issues/9).
