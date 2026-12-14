@@ -407,3 +407,36 @@ Compared with mabl: this pack still needs no mabl account and spends no mabl clo
 `ci/pr-agent/` runs PR-Agent 0.51.0 (MIT) in CircleCI, not as a GitHub-hosted Action. The review lane is OpenRouter `anthropic/claude-opus-4.8` with fallback `deepseek/deepseek-r1` (the review profile: a different model from the coding lane, and not a Sonnet model). Auto-approval and auto-merge stay off. A pull request cannot turn them on through a settings file. Keys stay in CircleCI environment variables.
 
 Is it good enough to cut one overlapping paid reviewer? Not on this evidence. It is a comment-only backup while Gitar's automatic reviews are paused. Bito, cubic, and Gitar still cover the same pull requests with their own apps, and a person still has to approve before merge. Audrey decides whether to drop one after she reads a live review from this job. This note does not cancel a plan.
+
+## 2026-12-14 — Daily scan (Git-Master)
+
+Official pages rechecked on 14 December 2026 (price-token compare and a read of the changed page text). GitHub releases, GitHub search and the Hacker News front page were checked the same day. This covers the gap since 11 December; no scan ran over the weekend.
+
+### Tools we track
+
+| Tool | What changed since 11 Dec | Verdict |
+| --- | --- | --- |
+| Gitar | The "Free for Open Source" plan now says it is not available to commercial projects (public repo and OSI license still required). Paid plan prices are unchanged | Wording only; our paid use is unaffected |
+| mabl, Octopus Deploy, Devin, Bito, SonarCloud, CircleCI, cubic, GitGuardian, Neon | No price, free-tier or page change | Unchanged |
+
+Subscription status (no amounts here; details are on the private Page): a monthly usage recap from the serverless Postgres host shows almost all of this month's cost comes from extra database branches, not compute, so pruning unused branches would cut it (any deletion needs Audrey's yes). An AI agent subscription and an AI search credit reload both failed to charge. A cloud-platform billing account is still past due. A consumer AI chat subscription ended on 12 December. An older secrets-manager invoice is still being chased. No new paid dev-tool vendor found.
+
+### FOSS alternatives in the table: new releases
+
+| Project | Release | Note |
+| --- | --- | --- |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | v1.54.0 (12 Dec), MIT | Routine release; still the closest free Devin-style agent |
+
+No new release: Playwright (v1.66.0, pinned for WR #10), PR-Agent (v0.51.0, pinned for WR #9), Gitleaks (v8.30.1), Semgrep (v1.189.0), Argo CD (v3.6.6), chrome-devtools-mcp (v1.16.0), tear (v0.3.1).
+
+### New and trending
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [poshan0126/cnp-review](https://github.com/poshan0126/cnp-review) | Code review, bug-hunting and security-audit skills for coding agents | 32 | MIT | Created 11 Dec, no release. Self-reported benchmark only; watch as a possible prompt pack for the PR-Agent job (WR #9) |
+| [rriyansh/junit-triage](https://github.com/rriyansh/junit-triage) | Finds missing tests and real regressions across sharded JUnit XML reports; dependency-free Python CLI | 3 | MIT | Created 12 Dec. Could read Playwright JUnit output in CircleCI; too new to adopt |
+| [joelp22-maker/kev-deadline-check](https://github.com/joelp22-maker/kev-deadline-check) | GitHub Action that fails a build when a dependency CVE is past its CISA KEV deadline | 0 | MIT | Created 14 Dec. Small idea we could copy into a scanner step; watch |
+
+Hacker News, dev-tool items: "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log" (280 points), a reason to cap log size for any local agent runner; "HashiCorp HCP Terraform is still down after the weekend" (198 points), so don't depend on HCP for our deploys; "Show HN: TabRetake" re-records app demos from JSON with Playwright and FFmpeg.
+
+No new WR issue: nothing new is mature enough to build on; WRs #9 and #10 still cover the build-our-own work.
