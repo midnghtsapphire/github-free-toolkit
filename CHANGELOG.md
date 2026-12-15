@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-15 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 15 December 2026 section to `Library/paid-tools-tracker.md`: Neon's pricing page now shows whole-backend cost examples (unit rates and free tier unchanged); Gitar bot notes say the monthly PR review limit is nearly reached until 1 January; no other pricing or free-tier change at the tracked tools; Kodus, Qlty, Flux and Cypress releases noted; rsim and bahia added to watch; a cluster of likely malware-lure repos flagged. No amounts or account details.
+
 ## 2026-12-14 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 14 December 2026 section to `Library/paid-tools-tracker.md`: Gitar's open-source free plan now excludes commercial projects (paid plans unchanged); no other pricing or free-tier change at the tracked tools; OpenHands v1.54.0 released; cnp-review, junit-triage and kev-deadline-check added to watch. No amounts or account details.
