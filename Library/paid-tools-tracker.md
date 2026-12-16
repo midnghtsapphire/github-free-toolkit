@@ -440,3 +440,42 @@ No new release: Playwright (v1.66.0, pinned for WR #10), PR-Agent (v0.51.0, pinn
 Hacker News, dev-tool items: "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log" (280 points), a reason to cap log size for any local agent runner; "HashiCorp HCP Terraform is still down after the weekend" (198 points), so don't depend on HCP for our deploys; "Show HN: TabRetake" re-records app demos from JSON with Playwright and FFmpeg.
 
 No new WR issue: nothing new is mature enough to build on; WRs #9 and #10 still cover the build-our-own work.
+
+## 2026-12-15 — Daily scan (Git-Master)
+
+Official pages rechecked on 15 December 2026 (price-token compare plus a read of the changed page text, against the 14 December snapshots). GitHub releases, GitHub search and the Hacker News front page were checked the same day.
+
+### Tools we track
+
+| Tool | What changed since 14 Dec | Verdict |
+| --- | --- | --- |
+| Neon | Pricing page rewritten around whole-backend cost examples (Postgres, Auth, Object Storage, Functions, egress) instead of database-only "typical spend". Unit rates are unchanged: compute per CU-hour on Launch and Scale, storage per GB-month, 500 GB egress included per project, branch-hour rate, 100 free projects. The example totals are higher only because they now include the other services | Wording and examples only; no price or free-tier change |
+| Gitar | Pricing page unchanged. Bot notes on our pull requests now say the author is close to the monthly PR review limit, which resets on 1 January, and point to sales for a higher limit | Same usage-cap story as before; still do not pay a higher tier. Our PR-Agent job (WR #9) is the backup |
+| mabl, Octopus Deploy, Devin, Bito, SonarCloud, CircleCI, cubic, GitGuardian | No price, free-tier or page change | Unchanged |
+
+Subscription status (no amounts here; details are on the private Page): no new paid dev-tool vendor found. An AI agent subscription and a photo-editor subscription failed to charge again. The cloud-platform billing account is still past due, and one of its projects is now at risk of suspension. The older secrets-manager invoice is still being chased.
+
+### FOSS alternatives in the table: new releases
+
+| Project | Release | Note |
+| --- | --- | --- |
+| [Kodus](https://github.com/kodustech/kodus-ai) | 2.2.21 and selfhosted-2.2.15 (15 Dec) | Routine releases; still a self-hosted reviewer backup |
+| [Qlty](https://github.com/qltysh/qlty) | v0.681.0 (14 Dec), Business Source License | Routine |
+| [Flux](https://github.com/fluxcd/flux2) | v2.10.2 (10 Dec), Apache-2.0 | Patch release |
+| [Cypress](https://github.com/cypress-io/cypress) | v16.5.1 (8 Dec), MIT | Patch release |
+
+No new release: Playwright (v1.66.0, pinned for WR #10), PR-Agent (v0.51.0, pinned for WR #9), OpenHands (v1.54.0), Gitleaks (v8.30.1), Semgrep (v1.189.0), Argo CD (v3.6.6), Woodpecker CI (v3.21.0), Kamal (v2.12.0), chrome-devtools-mcp (v1.16.0).
+
+### New and trending
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [runtypelabs/rsim](https://github.com/runtypelabs/rsim) | CLI for testing changes to AI agents | 8 | MIT | Created 14 Dec, no release. Could become a regression check for our bots' prompts; watch |
+| [gerodp/bahia](https://github.com/gerodp/bahia) | Agent-agnostic development environment in Rust: parallel worktree sessions, cross-model reviews, PR watcher | 5 | MIT | Created 14 Dec. Too new; watch |
+| [A7s-AI/a7s-builder](https://github.com/A7s-AI/a7s-builder) | Agent-native full-stack builder for Cloudflare Workers, D1 and R2 | 133 | MIT | Created 14 Dec. Not a replacement for a tool we pay for |
+
+Caution: GitHub search also surfaced several 20-star Windows "utility" repos created within minutes of each other by throwaway-looking accounts (Git status dashboard, SSH key switcher, WSL disk compactor). That pattern is common for malware lures; do not download or run them.
+
+Hacker News, dev-tool items: "HashiCorp HCP Terraform is still down after the weekend" (692 points), still a reason not to depend on HCP; "I got hacked and now treat local security with more care" (389 points), relevant to local agent runners; "Technical Review at Oxide" (464 points) on review culture; "Simulating iOS and Android" (peachsim, 244 points), a possible mobile test target later; "Show HN: Grad", an open-source post-training stack.
+
+No new WR issue: nothing new is mature enough to build on; WRs #9 and #10 still cover the build-our-own work.
