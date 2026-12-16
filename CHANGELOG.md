@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-16 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 16 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the tracked tools; GitHub pull request artifacts (public preview, free) noted as a home for WR #9 and #10 reports; Argo CD, Cypress and Kodus releases noted; Skydive-style agent repos noted, one flagged for caution. No amounts or account details.
+
 ## 2026-12-15 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 15 December 2026 section to `Library/paid-tools-tracker.md`: Neon's pricing page now shows whole-backend cost examples (unit rates and free tier unchanged); Gitar bot notes say the monthly PR review limit is nearly reached until 1 January; no other pricing or free-tier change at the tracked tools; Kodus, Qlty, Flux and Cypress releases noted; rsim and bahia added to watch; a cluster of likely malware-lure repos flagged. No amounts or account details.

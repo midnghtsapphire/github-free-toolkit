@@ -479,3 +479,42 @@ Caution: GitHub search also surfaced several 20-star Windows "utility" repos cre
 Hacker News, dev-tool items: "HashiCorp HCP Terraform is still down after the weekend" (692 points), still a reason not to depend on HCP; "I got hacked and now treat local security with more care" (389 points), relevant to local agent runners; "Technical Review at Oxide" (464 points) on review culture; "Simulating iOS and Android" (peachsim, 244 points), a possible mobile test target later; "Show HN: Grad", an open-source post-training stack.
 
 No new WR issue: nothing new is mature enough to build on; WRs #9 and #10 still cover the build-our-own work.
+
+## 2026-12-16 — Daily scan (Git-Master)
+
+Official pages rechecked on 16 December 2026 (price-token compare plus a read of the changed page text, against the 15 December snapshots). GitHub releases, GitHub search, the GitHub Changelog and the Hacker News front page were checked the same day.
+
+### Tools we track
+
+| Tool | What changed since 15 Dec | Verdict |
+| --- | --- | --- |
+| mabl, Octopus Deploy, Devin, Bito, SonarCloud, CircleCI, cubic, GitGuardian, Neon | No price or free-tier change. Only menu wording moved (Devin, GitGuardian, Neon navigation links) | Unchanged |
+| Gitar | Pricing page unchanged. Bot is posting reviews on our pull requests again today | Still do not pay a higher tier; PR-Agent job (WR #9) stays the backup |
+
+Subscription status (no amounts here; details are on the private Page): no new paid dev-tool vendor or receipt found. An AI search credit reload failed to charge again. Two phone-app subscriptions (not dev tools) were declined. A domain registrar sent a notice that domains will auto-renew.
+
+### Platform news
+
+GitHub [pull request artifacts](https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview/) went to public preview on 15 December, free on github.com. Pull requests get an Artifacts tab for Markdown or HTML reports tied to a commit, published with `PUT /repos/{owner}/{repo}/pulls/{pr}/artifacts/{name}` or the `gh pr-artifact` extension, with no GitHub-hosted Actions needed. Our PR-Agent job (WR #9) and Playwright pack (WR #10) could post their review and test reports there from CircleCI. That fits inside those two WRs, so no new WR. Each account has to turn it on under Feature Preview.
+
+### FOSS alternatives in the table: new releases
+
+| Project | Release | Note |
+| --- | --- | --- |
+| [Argo CD](https://github.com/argoproj/argo-cd) | v3.6.7 (15 Dec), v3.7.0-rc1 pre-release (16 Dec), Apache-2.0 | Patch plus release candidate; stay on stable |
+| [Cypress](https://github.com/cypress-io/cypress) | v16.6.0 (15 Dec), MIT | Minor release |
+| [Kodus](https://github.com/kodustech/kodus-ai) | 2.2.22 (16 Dec) | Routine |
+
+No new release: Playwright (v1.66.0, pinned for WR #10), PR-Agent (v0.51.0, pinned for WR #9), OpenHands (v1.54.0), Gitleaks (v8.30.1), Semgrep (v1.189.0), TruffleHog (v3.100.1), Trivy (v0.77.0), Qlty (v0.681.0), Flux (v2.10.2), Woodpecker CI (v3.21.0), Kamal (v2.12.0), chrome-devtools-mcp (v1.16.0), SonarQube Community (26.12).
+
+### New and trending
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [github/pr-artifacts-getting-started](https://github.com/github/pr-artifacts-getting-started) | GitHub's sample recipes for PR artifacts (assessment and visual diff scripts) | 27 | MIT | Official. Use the recipes when WR #9 and #10 are built |
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) | Voice or text desktop-control agent, open-source answer to OpenAI's new Skydive | ~1.9k | MIT | Created 14 Dec, on the HN front page. Not a replacement for a tool we pay for |
+| [icodehq/icode-dive](https://github.com/icodehq/icode-dive) | Another Skydive-style voice computer-use harness | 493 | Apache-2.0 | Created 15 Dec by a two-month-old account with 3 followers. Treat with caution; don't run it |
+
+Hacker News, dev-tool items: "Go Contributions in the LLM Era" (Go blog, 496 points) on how a big project handles AI-written patches; "AI was cheap until we couldn't work without it" (349 points), on AI tool price rises, which backs our build-our-own plan; "AI attack tools are making margin calls on tech debt" (Krebs, 389 points), a reason to keep secret and dependency scanning on; Fly.io "Sprites 2" (162 points), sandbox VMs for agents.
+
+No new WR issue: WRs #9 and #10 still cover the build-our-own work, and PR artifacts fit inside them.
