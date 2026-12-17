@@ -2,6 +2,16 @@
 
 Play-by-play record per revvel-standards. Append-only. Newest first.
 
+## 2026-12-17 — Git-Master session — Daily dev-tools scan
+
+- **Actor:** Git-Master (GitHub orchestrator)
+- **Requested by:** Audrey Evans, standing daily dev-tools scout routine
+- **Role:** executed
+- **Files:** `Library/paid-tools-tracker.md`, `CHANGELOG.md`, `LEDGER.md`
+- **What was done:** Rechecked the ten official pricing pages against the 16 December snapshots (no price change; Neon menu gained one solutions link). Checked vendor changelogs, Gmail for dev-tool billing (status only here), latest releases of the FOSS alternatives with `gh api`, GitHub search for new repos, the GitHub Changelog and the Hacker News front page. Appended a dated section; earlier sections unchanged.
+- **Decisions:** PRs #23 and #24 were both merged on 16 December, so `daily/2026-12-17` was cut from `daily/2026-12-16` (0ac39b6) with no stacking needed. No new WR. Pull request is not self-merged.
+- **Open / handoff:** The daily branches from 10 to 16 December still need a daily-to-main PR when Audrey or the merge lane is ready.
+
 ## 2026-12-16 — Git-Master session — Daily dev-tools scan
 
 - **Actor:** Git-Master (GitHub orchestrator)

@@ -518,3 +518,49 @@ No new release: Playwright (v1.66.0, pinned for WR #10), PR-Agent (v0.51.0, pinn
 Hacker News, dev-tool items: "Go Contributions in the LLM Era" (Go blog, 496 points) on how a big project handles AI-written patches; "AI was cheap until we couldn't work without it" (349 points), on AI tool price rises, which backs our build-our-own plan; "AI attack tools are making margin calls on tech debt" (Krebs, 389 points), a reason to keep secret and dependency scanning on; Fly.io "Sprites 2" (162 points), sandbox VMs for agents.
 
 No new WR issue: WRs #9 and #10 still cover the build-our-own work, and PR artifacts fit inside them.
+
+## 2026-12-17 — Daily scan (Git-Master)
+
+Official pages rechecked on 17 December 2026 (price-token compare plus a read of the changed page text, against the 16 December snapshots). Vendor changelogs (CircleCI, Devin, Neon, Octopus), GitHub releases, GitHub search, the GitHub Changelog and the Hacker News front page were checked the same day.
+
+### Tools we track
+
+| Tool | What changed since 16 Dec | Verdict |
+| --- | --- | --- |
+| mabl, Octopus Deploy, Devin, Bito, Gitar, SonarCloud, CircleCI, cubic, GitGuardian | No price or free-tier change. Page text identical apart from markup | Unchanged |
+| Neon | No price or free-tier change. The menu gained a new "Software factories" solutions page (marketing for coding agents that turn issues into PRs on Neon branches) | Unchanged; nothing to buy |
+| CircleCI changelog | 15 Dec: Xcode 27.3 image and a Server 4.9.10 patch. No plan or credit change | Unchanged |
+| Devin release notes | 15 Dec: UI language and attachment features only | Unchanged |
+
+Subscription status (no amounts here; details are on the private Page): no new paid dev-tool vendor or receipt found. An AI agent subscription and a photo-editing API subscription that were already failing failed to charge again, and the agent vendor says the plan could not be renewed. GitHub emailed two permission-update requests from already-installed GitHub Apps (an AI agent connector and a cloud host); leave them for Audrey to accept or ignore.
+
+### Platform news
+
+- GitHub CLI now issues [expiring tokens by default for new sign-ins](https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/) (16 Dec). Existing `gh` logins keep working, but any bot box or runner that signs in again will get a token that expires, so scheduled scripts that rely on `gh` may need a re-login or a refresh step. Worth a note in the auto-heal scripts.
+- GitHub code scanning: [weekly scheduled AI scans](https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/) (public preview) and [assigning alerts to agentic autofix through the REST API](https://github.blog/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/). Free on public repos; on private repos code scanning is a paid add-on, so we do not turn it on there.
+- Security news to act on: Redis [confirmed a breach](https://redis.io/blog/security-incident-redis-development-systems-122026/) of backups from 26 customer databases (check whether any app uses a Redis Cloud database and rotate its password if so); PgBouncer 1.26.2 fixes 10 CVEs (Neon manages its own pooler; self-hosted poolers should update); a Linux privilege-escalation bug affects kernels from v4.20 (patch boxes and runners when distros ship fixes); a critical PHP security release is coming.
+
+### FOSS alternatives in the table: new releases
+
+| Project | Release | Note |
+| --- | --- | --- |
+| [OpenCode](https://github.com/anomalyco/opencode) | v2.6.0 and v2.6.1 (17 Dec), MIT, about 234k stars | Desktop app moved from Electron to native Rust (on the HN front page). Free AI coding agent that works with our existing model keys; no change to what we pay for |
+| [TruffleHog](https://github.com/trufflesecurity/trufflehog) | v3.100.2 (17 Dec), AGPL-3.0 | Patch release |
+| [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | v1.17.0 (17 Dec), Apache-2.0 | Minor release; complements Playwright |
+| [Kodus](https://github.com/kodustech/kodus-ai) | 2.2.23 (16 Dec) | Routine |
+
+No new release: Playwright (v1.66.0, pinned for WR #10), PR-Agent (v0.51.0, pinned for WR #9), OpenHands (v1.54.0), Gitleaks (v8.30.1), Semgrep (v1.189.0), Trivy (v0.77.0), Qlty (v0.681.0), Flux (v2.10.2), Woodpecker CI (v3.21.0), Kamal (v2.12.0), SonarQube Community (26.12), Argo CD (v3.6.7 stable, v3.7.0-rc1), Cypress (v16.6.0).
+
+### New and trending
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [current/matter](https://github.com/current/matter) | Control Claude Code, Codex and other coding agents from any computer or phone | ~320 | MIT | Created 15 Dec. Convenience tool; replaces nothing we pay for. Watch |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Open-source voice and screen agent for macOS (Skydive alternative) | ~24k | MIT | Created 15 Dec. Very fast star growth for a two-day-old repo; not a dev tool we pay for. Watch only |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust Skydive-style desktop agent for Linux, Windows and macOS | ~2.0k | Apache-2.0 | Created 15 Dec. Not a replacement for a paid tool |
+
+Caution, do not download or run: GitHub search for "testing", "ci" and "deploy" is flooded by about 190-star repos created on 14 December by throwaway-looking accounts that claim to ship paid Windows software for free (test automation IDEs, SQL deploy tools, MATLAB, Cinema 4D and sample libraries), plus a "Lossless Scaling" desktop repo from a zero-follower account and a cluster of NSFW "AI generator" repos with no license. That pattern is typical of malware lures.
+
+Hacker News, dev-tool items: OpenCode's native Rust rewrite (153 points); "AI undermines decades of research on effective problem solving" (fast.ai, 580 points); Redis breach (406 points); PgBouncer CVEs (270 points).
+
+No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.
