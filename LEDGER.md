@@ -2,6 +2,16 @@
 
 Play-by-play record per revvel-standards. Append-only. Newest first.
 
+## 2026-12-18 — Git-Master session — Daily dev-tools scan
+
+- **Actor:** Git-Master (GitHub orchestrator)
+- **Requested by:** Audrey Evans, standing daily dev-tools scout routine
+- **Role:** executed
+- **Files:** `Library/paid-tools-tracker.md`, `CHANGELOG.md`, `LEDGER.md`
+- **What was done:** Rechecked the ten official pricing pages against the 17 December snapshots (no price or free-tier change). Checked vendor changelogs, Gmail for dev-tool billing (status only here; amounts on private Page), latest releases of the FOSS alternatives with `gh api`, GitHub search for new repos, the GitHub Changelog and the Hacker News front page. Appended a dated section; earlier sections unchanged.
+- **Decisions:** PR #25 (`git-master/devtools-scan-2026-12-17` -> `daily/2026-12-17`) is still open, so `daily/2026-12-18` and `git-master/devtools-scan-2026-12-18` were branched from `ced672a4` (stacked on PR #25) to preserve append-only continuity without merge conflicts. No new WR. Pull request is not self-merged.
+- **Open / handoff:** PR #25 and today's PR await review/merge. Daily branches from 10 December onward still need a daily-to-main PR when Audrey or Proofy is ready.
+
 ## 2026-12-17 — Git-Master session — Daily dev-tools scan
 
 - **Actor:** Git-Master (GitHub orchestrator)

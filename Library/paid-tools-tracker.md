@@ -564,3 +564,50 @@ Caution, do not download or run: GitHub search for "testing", "ci" and "deploy" 
 Hacker News, dev-tool items: OpenCode's native Rust rewrite (153 points); "AI undermines decades of research on effective problem solving" (fast.ai, 580 points); Redis breach (406 points); PgBouncer CVEs (270 points).
 
 No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.
+
+## 2026-12-18 — Daily scan (Git-Master)
+
+Official pages rechecked on 18 December 2026 (price-token compare plus a read of changed page text against the 17 December snapshots). Vendor changelogs (CircleCI, Devin, Neon), GitHub releases, GitHub search, the GitHub Changelog and the Hacker News front page were checked the same day.
+
+### Tools we track
+
+| Tool | What changed since 17 Dec | Verdict |
+| --- | --- | --- |
+| mabl, Octopus Deploy, Bito, Gitar, SonarCloud, CircleCI, cubic, GitGuardian, Neon | No price or free-tier change. Gitar's bot noted the monthly PR review limit is nearly reached until 1 January (fits the decision not to buy a higher tier) | Unchanged |
+| Devin | No price or free-tier change. Release notes (17 Dec): Enterprise multiple organization roles for users and IdP groups only | Unchanged |
+
+Subscription status (no amounts or account details here; details are on the private Page): no new paid dev-tool vendor or receipt found. Previously failing AI, cloud billing and photo-editing subscriptions sent repeat payment notices. Perplexity announced Perplexity for Engineering (Mac app and CLI coding agent); noted for awareness, nothing to buy.
+
+### Platform and security news
+
+- GitHub code scanning: [AI Scan adds alerts for weak and classical cryptography](https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/) (18 Dec, public preview). Free on public repos; paid add-on on private repos, so keep off private repos.
+- GitHub MCP server: [list GitHub Code Quality findings via MCP](https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/) (17 Dec); pull request Overview page adds check reruns and review management (public preview, 17 Dec).
+- Security news to note: Keycloak authentication-bypass / account-takeover vulnerability (CVE-2026-127227); 1Password browser autofill leak disclosure; Contabo VPS breach report.
+
+### FOSS alternatives in the table: new releases
+
+| Project | Release | Note |
+| --- | --- | --- |
+| [Playwright](https://github.com/microsoft/playwright) | v1.66.1 (18 Dec), Apache-2.0, ~102.8k stars | Patch release (WebKit macOS locale fix and Firefox rolls). WR #10 currently pins v1.66.0; safe to bump later |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | v1.55.0 (18 Dec), MIT, ~95.8k stars | Adds DigitalOcean session support |
+| [OpenCode](https://github.com/anomalyco/opencode) | v2.6.4 (18 Dec), MIT, ~234.1k stars | Consolidates sessions sidebar and top tabs |
+| [Semgrep](https://github.com/semgrep/semgrep) | v1.190.0 (17 Dec), LGPL-2.1, ~18.4k stars | Adds CLI upgrade notice in `semgrep ci` |
+| [Qlty](https://github.com/qltysh/qlty) | v0.682.0 (18 Dec), ~3.3k stars | Adds `--no-cloud-config` / `QLTY_NO_CLOUD_CONFIG` flag to force local `.qlty/qlty.toml` |
+| [Kamal](https://github.com/basecamp/kamal) | v2.13.0 (18 Dec), MIT, ~14.8k stars | Security update requiring `kamal-proxy` v0.10.5 (fixes GHSA-g5gj-723m-2f9x) |
+| [Kodus](https://github.com/kodustech/kodus-ai) | web-1.2.20 (17 Dec), ~1.7k stars | Routine |
+
+No new release: PR-Agent (v0.51.0, pinned for WR #9), TruffleHog (v3.100.2), Gitleaks (v8.30.1), Trivy (v0.77.0), Flux (v2.10.2), Woodpecker CI (v3.21.0), SonarQube Community (26.12), Argo CD (v3.6.7), Cypress (v16.6.0), chrome-devtools-mcp (v1.17.0).
+
+### New and trending
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [ftooling/fcode](https://github.com/ftooling/fcode) | Native Rust coding-agent harness (CLI, TUI, Tauri desktop, MCP, ACP, `/swarm`) | ~176 | AGPL-3.0 | Created 17 Dec. Watch; replaces nothing we pay for |
+| [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) | Identity, RBAC and MCP gateway governance for humans and AI agents | ~578 | MIT | Created 16 Dec. Watch; not a replacement for a paid tool |
+| [perplexityai/perplexity](https://github.com/perplexityai/perplexity) | CLI for Perplexity for Engineering (steers Perplexity Computer sessions from terminal or CI) | ~40 | Custom / NOASSERTION | Announced 17/18 Dec. Vendor CLI; nothing to buy |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | Research preview Rust-like dependently-typed verification language | ~422 | Apache-2.0 | Created 17 Dec. Unmaintained research preview; not for production |
+| [web-casa/divemakeup](https://github.com/web-casa/divemakeup) | ~30 MB Go open-source alternative to OpenAI Skydive (v0.4.2) | ~593 | Custom / NOASSERTION | Created 17 Dec (HN 210 pts). Not a dev tool we pay for |
+
+Hacker News, dev-tool and security items: Mistral 5 Nano and Flash (1,550 pts); OpenCode v2.6.0 native desktop on Rune (994 pts); 1Password autofill leak (542 pts); Keycloak CVE-2026-127227 (439 pts); Lies, Damned Lies, and AI Benchmarks (298 pts); Contabo breach (151 pts).
+
+No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.

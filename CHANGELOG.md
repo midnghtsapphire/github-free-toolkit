@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-18 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 18 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the tracked tools (Gitar monthly PR review limit warning noted); GitHub AI Scan cryptography alerts and MCP Code Quality findings noted; Keycloak CVE-2026-127227, 1Password autofill leak and Contabo breach noted; Playwright v1.66.1, OpenHands v1.55.0, OpenCode v2.6.4, Semgrep v1.190.0, Qlty v0.682.0, Kamal v2.13.0 and Kodus releases noted; Perplexity for Engineering CLI and new watch-list repos noted. No amounts or account details.
+
 ## 2026-12-17 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 17 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the tracked tools (Neon added a "Software factories" solutions page only); GitHub CLI expiring tokens for new sign-ins and code scanning AI scans noted; Redis breach, PgBouncer CVEs and a Linux privilege-escalation bug noted; OpenCode, TruffleHog, chrome-devtools-mcp and Kodus releases noted; a large cluster of likely malware-lure repos flagged. No amounts or account details.
