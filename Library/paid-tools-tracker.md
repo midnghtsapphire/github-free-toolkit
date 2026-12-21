@@ -611,3 +611,48 @@ No new release: PR-Agent (v0.51.0, pinned for WR #9), TruffleHog (v3.100.2), Git
 Hacker News, dev-tool and security items: Mistral 5 Nano and Flash (1,550 pts); OpenCode v2.6.0 native desktop on Rune (994 pts); 1Password autofill leak (542 pts); Keycloak CVE-2026-127227 (439 pts); Lies, Damned Lies, and AI Benchmarks (298 pts); Contabo breach (151 pts).
 
 No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.
+
+## 2026-12-21 — Daily scan (Git-Master)
+
+Official pages rechecked on 21 December 2026 (price-token compare plus rendered-text verification against the 18 December snapshots). Vendor changelogs (Neon), GitHub releases, GitHub search, the GitHub Changelog and the Hacker News front page were checked the same day.
+
+### Tools we track
+
+| Tool | What changed since 18 Dec | Verdict |
+| --- | --- | --- |
+| mabl, Octopus Deploy, Devin, Bito, Gitar, SonarCloud, CircleCI, cubic, GitGuardian | No price or free-tier change. | Unchanged |
+| Neon | No price or free-tier change. Neon Changelog 88 (18 Dec) added spending limits, Tables editor testing on protected branches, and Neon AI Gateway for coding agents. | Unchanged (worth enabling a spending limit and pruning idle extra branches) |
+
+Subscription status (no amounts or account details here; details are on the private Page): no new paid dev-tool vendor or receipt found. Weekly usage recap arrived from an already-tracked database provider (driven almost entirely by idle extra branches); previously failing AI, cloud billing, creative-suite and photo-editing subscriptions sent repeat billing notices, and one photo-editing subscription canceled after repeated declines.
+
+### Platform and security news
+
+- GitHub code scanning: [new webhook event for completed SARIF uploads](https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/) (21 Dec) — useful for automating downstream checks after security scans finish.
+- GitHub platform: [GPT-Ada in private preview for GitHub Copilot](https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/) (21 Dec); [GitHub Apps now trust Actions workflows as credentials](https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/) (18 Dec).
+- Security warning (do not run): JFrog disclosed [~4k malicious agent skills on skills.sh delivering a Windows infostealer ("LeaderboardCoup")](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) (HN). A matching cluster of newly created 21 Dec no-license `*-kit` "Agent Skills" repos (Playwright, Go code review, Kubernetes CI/CD, etc., all sitting at ~370 stars) appeared in GitHub search today — treat as untrusted and do not install or run.
+- Security tooling note: [Yubikey-Agent added post-quantum SSH key support](https://words.filippo.io/yubikey-agent-pqc/) (HN).
+
+### FOSS alternatives in the table: new releases
+
+| Project | Release | Note |
+| --- | --- | --- |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | v1.57.0 (18 Dec), MIT | Up from v1.55.0 on the 18 Dec scan |
+| [OpenCode](https://github.com/anomalyco/opencode) | v2.6.6 (20 Dec), MIT, ~235.0k stars | Up from v2.6.4 on the 18 Dec scan |
+| [Qlty](https://github.com/qltysh/qlty) | v0.682.1 (18 Dec), ~3.3k stars | Patch release up from v0.682.0 |
+| [Kodus](https://github.com/kodustech/kodus-ai) | 2.2.28 (21 Dec), AGPLv3, ~1.8k stars | Routine release |
+
+No new release since 18 Dec: Playwright (v1.66.1, Apache-2.0, ~103.1k stars; WR #10 pins v1.66.0), Semgrep (v1.190.0, LGPL-2.1, ~18.4k stars), Kamal (v2.13.0, MIT, ~14.8k stars), PR-Agent (v0.51.0, pinned for WR #9), Gitleaks (v8.30.1, MIT, ~32.0k stars), TruffleHog (v3.100.2), Trivy (v0.77.0), Flux (v2.10.2, Apache-2.0, ~8.8k stars), Woodpecker CI (v3.21.0, Apache-2.0, ~8.4k stars), Cypress (v16.6.0, MIT, ~51.1k stars), chrome-devtools-mcp (v1.17.0, ~64.0k stars).
+
+### New and trending
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Open-source macOS voice + screen agent alternative to OpenAI Skydive | ~38.0k | MIT | Created 15 Dec. Watch; not a paid dev tool we use |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | ~10–14 MB Rust cross-platform (Linux/Windows/macOS) desktop agent | ~4.9k | Apache-2.0 | Created 15 Dec. Watch; lightweight cross-platform option |
+| [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) | Harness for coding agents (Claude Code, etc.) to draw research-paper figures and tables | ~1.0k | Apache-2.0 | Created 16 Dec. Watch; not a replacement for a paid dev tool |
+
+Note: `anthropics/rattle` (listed 18 Dec) grew to ~28.6k stars (Apache-2.0); still a research preview, not for production.
+
+Hacker News, dev-tool and security items: Mistral 5 Architecture Notes (559 pts); OpenAI Voyager announced (289 pts); Formal Methods Theater (279 pts); Yubikey-Agent post-quantum SSH keys (170 pts); 4k malicious agent skills on skills.sh deliver a Windows infostealer (28 pts).
+
+No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.
