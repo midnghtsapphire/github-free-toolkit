@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-22 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 22 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the tracked tools; Devin 21 Dec release notes (GitLab/Azure DevOps review compatibility, Code Scan finding timelines, `branch` target for single-repo scans); GitHub Changelog 21 Dec (Claude Opus 5.6 and Claude Sonnet 5.6 in Copilot, issue timeline preview by default) and GitHub Agentic Workflows weekly update; Kimi K3.2 Flash launch; OpenHands v1.58.0 and OpenCode v2.6.7 noted; Kamal v2.13.0 still current; unrefuse, divemakeup, AI-IAM and rattle noted on the watch list. No amounts or account details.
+
 ## 2026-12-18 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 18 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the tracked tools (Gitar monthly PR review limit warning noted); GitHub AI Scan cryptography alerts and MCP Code Quality findings noted; Keycloak CVE-2026-127227, 1Password autofill leak and Contabo breach noted; Playwright v1.66.1, OpenHands v1.55.0, OpenCode v2.6.4, Semgrep v1.190.0, Qlty v0.682.0, Kamal v2.13.0 and Kodus releases noted; Perplexity for Engineering CLI and new watch-list repos noted. No amounts or account details.
