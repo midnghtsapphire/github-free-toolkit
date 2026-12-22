@@ -611,3 +611,42 @@ No new release: PR-Agent (v0.51.0, pinned for WR #9), TruffleHog (v3.100.2), Git
 Hacker News, dev-tool and security items: Mistral 5 Nano and Flash (1,550 pts); OpenCode v2.6.0 native desktop on Rune (994 pts); 1Password autofill leak (542 pts); Keycloak CVE-2026-127227 (439 pts); Lies, Damned Lies, and AI Benchmarks (298 pts); Contabo breach (151 pts).
 
 No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.
+
+## 2026-12-22 — Daily scan (Git-Master)
+
+Official pages rechecked on 22 December 2026 (price-token compare plus a read of changed page text against the 18 December snapshots). Vendor changelogs (Devin, GitHub), GitHub releases, GitHub search, the GitHub Changelog and the Hacker News front page were checked the same day. This covers the gap since 18 December; no scan ran on 19–21 December.
+
+### Tools we track
+
+| Tool | What changed since 18 Dec | Verdict |
+| --- | --- | --- |
+| mabl, Octopus Deploy, Devin, Bito, Gitar, SonarCloud, CircleCI, cubic, GitGuardian, Neon | No price or free-tier change | Unchanged |
+
+### Platform news
+
+- Devin release notes (21 Dec): Devin Review compatibility for GitLab and Azure DevOps improved (fresh review on re-request); a beta v3 API for Code Scan finding activity timelines (up to 1,000 events); and a `branch` target parameter for single-repo Code Scans via API. No price or free-tier change.
+- GitHub Changelog (21 Dec): Claude Opus 5.6 and Claude Sonnet 5.6 launched in Copilot; issue timeline preview enabled by default. GitHub Agentic Workflows posted its 21 Dec weekly update.
+- Kimi K3.2 Flash launched.
+
+### FOSS alternatives in the table: new releases
+
+| Project | Release | Note |
+| --- | --- | --- |
+| [OpenHands](https://github.com/OpenHands/OpenHands) | v1.58.0 (21 Dec), MIT, ~96.1k stars | Routine release; still the closest free Devin-style agent |
+| [OpenCode](https://github.com/anomalyco/opencode) | v2.6.7 (22 Dec), MIT, ~235.3k stars | Patch release |
+| [Kamal](https://github.com/basecamp/kamal) | v2.13.0 (18 Dec), MIT, ~14.8k stars | Already noted on 18 Dec; still current |
+
+Unchanged / verified current: Playwright (v1.66.1, Apache-2.0, ~103.1k stars, pinned path for WR #10), Argo CD (v3.6.7, Apache-2.0, ~24.9k stars), Kodus (2.2.28, AGPLv3, ~1.8k stars), Semgrep (v1.190.0, LGPL-2.1, ~18.4k stars), Qlty (v0.682.1, BSL-1.1, ~3.3k stars), PR-Agent (v0.51.0, MIT, ~17.2k stars, pinned for WR #9), Gitleaks (v8.30.1, MIT, ~32.0k stars), TruffleHog (v3.100.2, AGPL-3.0, ~30.3k stars), Trivy (v0.77.0, Apache-2.0, ~41.3k stars), Cypress (v16.6.0, MIT, ~51.1k stars), Flux (v2.10.2, Apache-2.0, ~8.9k stars), Woodpecker CI (v3.21.0, Apache-2.0, ~8.4k stars).
+
+### New and trending
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [day50-dev/unrefuse](https://github.com/day50-dev/unrefuse) | Pi, Claude Code and OpenCode plugin that auto-switches models when hitting refusals | ~54 | — | Show HN, 121 pts. Watch |
+| [web-casa/divemakeup](https://github.com/web-casa/divemakeup) | ~30 MB Go cross-platform (macOS/Windows/Linux) open-source alternative to OpenAI Skydive | ~1.3k | Apache-2.0 | Created 17 Dec; already on the 18 Dec watch list, now with a public license. Watch |
+| [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) | Enterprise identity, RBAC and gateway governance for humans and AI agents (OIDC/JWT, token exchange) | ~922 | MIT | Created 16 Dec; already on the 18 Dec watch list. Watch |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | Research preview Rust-like dependently-typed verification language | ~31.2k | Apache-2.0 | Grew from ~422 stars on 18 Dec. Still a research preview; not for production |
+
+Hacker News, dev-tool items: discussion focused on Claude 5.6 coding/security refusals (1,330 pts) and alternatives, plus Inboxctl (80 pts).
+
+No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.
