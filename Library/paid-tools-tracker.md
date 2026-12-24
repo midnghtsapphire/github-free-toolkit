@@ -650,3 +650,35 @@ Unchanged / verified current: Playwright (v1.66.1, Apache-2.0, ~103.1k stars, pi
 Hacker News, dev-tool items: discussion focused on Claude 5.6 coding/security refusals (1,330 pts) and alternatives, plus Inboxctl (80 pts).
 
 No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.
+
+## Daily scan — 2026-12-24
+
+Scanned by Git-Master. Public facts only (no personal amounts or account details).
+
+### Tracked tools: pricing and free-tier check
+
+- **mabl, Octopus Deploy, Devin, Bito, Gitar (Sonar), SonarQube Cloud, CircleCI, cubic, GitGuardian:** No public pricing or free-tier changes since the 22 Dec 2026 scan.
+- **Devin changelog (22 Dec):** Redesigned sidebar session rows and Bot avatars on Home; inline 3D model attachment previews in chat. Also published a benchmark write-up (*Neon vs. Opus: we measured what benchmarks can't tell you*).
+- **GitHub Changelog (22–23 Dec):** Secret scanning added CrowdStrike and GoDaddy detectors (23 Dec) and a Confluent detector (22 Dec); public secret monitoring added alerts for generic patterns (22 Dec).
+
+### FOSS alternatives: release check
+
+- **New releases since 22 Dec:**
+  - **Cypress** `v16.7.0` (23 Dec 2026, MIT, ~51.1k stars) — up from `v16.6.0`.
+  - **OpenHands** `v1.60.0` (24 Dec 2026, MIT, ~96.3k stars) — up from `v1.58.0`.
+  - **TruffleHog** `v3.101.0` (22 Dec 2026, AGPL-3.0, ~30.3k stars) — up from `v3.100.2`.
+  - **Kodus** `selfhosted-2.2.16` (23 Dec 2026, AGPLv3, ~1.8k stars) — latest self-hosted tag.
+- **Unchanged since 22 Dec:** Playwright (`v1.66.1`, Apache-2.0, ~103.3k stars, pinned path for WR #10), OpenCode (`v2.6.7`, MIT, ~235.9k stars), PR-Agent (`v0.51.0`, MIT, ~17.3k stars, pinned for WR #9), Kamal (`v2.13.0`, MIT, ~14.8k stars), Argo CD (`v3.6.7`, Apache-2.0, ~24.9k stars), Flux (`v2.10.2`, Apache-2.0, ~8.9k stars), Semgrep (`v1.190.0`, LGPL-2.1, ~18.5k stars), Qlty (`v0.682.1`, BSL-1.1, ~3.3k stars), Gitleaks (`v8.30.1`, MIT, ~32.1k stars), Trivy (`v0.77.0`, Apache-2.0, ~41.4k stars), Woodpecker CI (`v3.21.0`, Apache-2.0, ~8.5k stars).
+
+### New and trending
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [erfanzar/inferrex](https://github.com/erfanzar/inferrex) | Independent Rust + Metal 4.1 LLM inference engine for Apple Silicon (runs 95B MoE in 23 GiB) | ~619 | MIT | `v0.1.0` (23 Dec), Show HN (327 pts). Watch |
+| [taisuii/cve-2026-114015-capture](https://github.com/taisuii/cve-2026-114015-capture) | Go GUI tool for reproducing CVE-2026-114015 HTTPS MITM capture | ~294 | MIT | Created 23 Dec. Security testing watch |
+| [ComposioHQ/botstack](https://github.com/ComposioHQ/botstack) | Deploy always-on AI bots to Vercel with one command | ~226 | MIT | Created 22 Dec. Watch |
+| [manurueda/dardo](https://github.com/manurueda/dardo) | Open-source Rust voice and screen agent (Skydive alternative) | ~152 | MIT | `v0.4.76` (24 Dec), Show HN (92 pts). Watch |
+
+Hacker News dev-tool highlights: Devin's *Neon vs. Opus* write-up (453 pts), Rust `1.101.0` release (85 pts), and Samsung moving SmartThings API access behind a paywall (200 pts).
+
+No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.

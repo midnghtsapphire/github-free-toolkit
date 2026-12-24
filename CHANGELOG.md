@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-24 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 24 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the tracked tools; Devin 22 Dec release notes (sidebar session rows, Bot avatars, inline 3D attachment previews) and *Neon vs. Opus* blog post; GitHub Changelog 22–23 Dec (CrowdStrike, GoDaddy, and Confluent secret scanning detectors plus generic-pattern public alerts); new FOSS releases Cypress `v16.7.0`, OpenHands `v1.60.0`, TruffleHog `v3.101.0`, and Kodus `selfhosted-2.2.16`; watch-list additions `inferrex`, `cve-2026-114015-capture`, `botstack`, and `dardo`. No amounts or account details.
+
 ## 2026-12-22 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 22 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the tracked tools; Devin 21 Dec release notes (GitLab/Azure DevOps review compatibility, Code Scan finding timelines, `branch` target for single-repo scans); GitHub Changelog 21 Dec (Claude Opus 5.6 and Claude Sonnet 5.6 in Copilot, issue timeline preview by default) and GitHub Agentic Workflows weekly update; Kimi K3.2 Flash launch; OpenHands v1.58.0 and OpenCode v2.6.7 noted; Kamal v2.13.0 still current; unrefuse, divemakeup, AI-IAM and rattle noted on the watch list. No amounts or account details.
