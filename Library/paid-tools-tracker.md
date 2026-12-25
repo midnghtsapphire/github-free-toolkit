@@ -682,3 +682,32 @@ Scanned by Git-Master. Public facts only (no personal amounts or account details
 Hacker News dev-tool highlights: Devin's *Neon vs. Opus* write-up (453 pts), Rust `1.101.0` release (85 pts), and Samsung moving SmartThings API access behind a paywall (200 pts).
 
 No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.
+
+## Daily scan — 2026-12-25
+
+Scanned by Git-Master. Public facts only (no personal amounts or account details).
+
+### Tracked tools: pricing and free-tier check
+
+- **mabl, Octopus Deploy, Devin, Bito, Gitar (Sonar), SonarQube Cloud, CircleCI, cubic, GitGuardian:** No public pricing or free-tier changes since the 24 Dec 2026 scan (all nine official pricing pages verified HTTP 200).
+- **Devin changelog:** No new entry since 22 Dec 2026.
+- **GitHub Changelog (24 Dec):** Added automations cron trigger and additional updates in GitHub Copilot for JetBrains.
+
+### FOSS alternatives: release check
+
+- **New releases since 24 Dec:** None (holiday quiet day across the tracked list).
+- **Unchanged since 24 Dec:** Playwright (`v1.66.1`, Apache-2.0, pinned path for WR #10), Cypress (`v16.7.0`, MIT), OpenHands (`v1.60.0`, MIT), OpenCode (`v2.6.7`, MIT), PR-Agent (`v0.51.0`, MIT, pinned for WR #9), Kamal (`v2.13.0`, MIT), Argo CD (`v3.6.7`, Apache-2.0), Flux (`v2.10.2`, Apache-2.0), Semgrep (`v1.190.0`, LGPL-2.1), Qlty (`v0.682.1`, BSL-1.1), TruffleHog (`v3.101.0`, AGPL-3.0), Gitleaks (`v8.30.1`, MIT), Trivy (`v0.77.0`, Apache-2.0), Woodpecker CI (`v3.21.0`, Apache-2.0), Kodus (`selfhosted-2.2.16`, AGPLv3).
+
+### New and trending
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [divergentlabsxyz/alderson](https://github.com/divergentlabsxyz/alderson) | Self-hosted Rust + ONNX streaming security sidecar for Envoy, CloudTrail, host, and AI-agent telemetry | ~214 | Custom (NOASSERTION) | Created 23 Dec. Security telemetry watch |
+| [Barrierpacut/vibe-audit](https://github.com/Barrierpacut/vibe-audit) | Local-first AI code security scanner for missing auth middleware, IDOR, hardcoded secrets, and logic bugs | ~101 | MIT | Created 24 Dec. Security scanning watch |
+| [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | Open standard for building and testing software with AI agents | ~98 | MIT | Created 24 Dec. Agent testing watch |
+| [liuhao321/AIQE](https://github.com/liuhao321/AIQE) | AI-assisted testing platform for requirements, test cases, web, app, and API automation | ~56 | MIT | Created 23 Dec. QA/testing watch |
+| [0xBreadguy/ai-slop-lint](https://github.com/0xBreadguy/ai-slop-lint) | Fast zero-dependency Rust prose linter for AI agent self-checks | ~49 | Apache-2.0 | Created 23 Dec. Linter watch |
+
+Hacker News dev-tool & security highlights: upstream `anacron` backdoor since Dec 2025 disclosed on `oss-security` (657 pts), `Neutrino-2` 26B reasoning model in 4.8 GB (739 pts), *A sonnet for another machine* on EIM-1 agent behavior (457 pts), and *Beating optimized CUDA with ordinary Rust* (423 pts).
+
+No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.
