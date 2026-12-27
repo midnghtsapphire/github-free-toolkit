@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-25 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 25 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the nine tracked tools; GitHub Changelog 24 Dec (automations cron trigger and updates in Copilot for JetBrains); no new FOSS releases among the 15 tracked alternatives; watch-list additions `alderson`, `vibe-audit`, `OpenFactory`, `AIQE`, and `ai-slop-lint`; HN security note on upstream `anacron` backdoor disclosure. No amounts or account details.
+
 ## 2026-12-24 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 24 December 2026 section to `Library/paid-tools-tracker.md`: no pricing or free-tier change at the tracked tools; Devin 22 Dec release notes (sidebar session rows, Bot avatars, inline 3D attachment previews) and *Neon vs. Opus* blog post; GitHub Changelog 22–23 Dec (CrowdStrike, GoDaddy, and Confluent secret scanning detectors plus generic-pattern public alerts); new FOSS releases Cypress `v16.7.0`, OpenHands `v1.60.0`, TruffleHog `v3.101.0`, and Kodus `selfhosted-2.2.16`; watch-list additions `inferrex`, `cve-2026-114015-capture`, `botstack`, and `dardo`. No amounts or account details.
