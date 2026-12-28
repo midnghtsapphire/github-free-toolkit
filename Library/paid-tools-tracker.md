@@ -711,3 +711,43 @@ Scanned by Git-Master. Public facts only (no personal amounts or account details
 Hacker News dev-tool & security highlights: upstream `anacron` backdoor since Dec 2025 disclosed on `oss-security` (657 pts), `Neutrino-2` 26B reasoning model in 4.8 GB (739 pts), *A sonnet for another machine* on EIM-1 agent behavior (457 pts), and *Beating optimized CUDA with ordinary Rust* (423 pts).
 
 No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.
+
+## Daily scan — 2026-12-28
+
+Scanned by Git-Master. Public facts only (no personal amounts or account details). Covers the gap since the 25 Dec 2026 scan.
+
+### Tracked tools: pricing and free-tier check
+
+- **mabl, Octopus Deploy, Devin, Bito, Gitar (Sonar), SonarQube Cloud, CircleCI, cubic, GitGuardian:** No list-price or free-tier change since the 25 Dec 2026 scan (all official pricing pages returned HTTP 200; compared with the saved 18 Dec snapshots).
+- **Wording and offer changes seen (no price change):**
+  - **mabl:** pricing page rewritten ("mabl pricing: how plans and credits work"). Still one annual, credit-based plan with a quote, a 14-day free trial, and unlimited local and CI runs; mobile app testing, a Technical Account Manager, and extra cloud credits are listed as add-ons.
+  - **Devin:** pricing page adds a limited-time "Free with ChatGPT" offer ($0, no card; Devin Cloud credit for 30 days for Free accounts that connect a paid ChatGPT plan; redeem by 3 Jan 2027). Free, Pro, Max, and Teams list prices are unchanged.
+  - **GitGuardian:** two Business-plan feature lines (NHI governance; corporate data sources) are now marked "(add-on)".
+  - **SonarQube Cloud:** the SCA note now says Advanced Security SCA is available on SonarQube Cloud Team and Enterprise (previously "Enterprise plan users").
+  - **Octopus Deploy:** renewal-price wording rephrased; same third-highest-of-12-months method.
+  - **Bito:** marketing line wording only. **CircleCI, cubic:** no text change.
+- **Devin release notes (23 Dec):** Claude Opus 5.6 (Preview) agent mode, large-file direct upload, Streamer mode, in-place Devin Review finding updates on GitLab/Bitbucket/Azure DevOps, branch picker for multi-repo code scans. Features only, no plan change.
+- **CircleCI changelog:** latest entry 18 Dec (stacked PR pipeline values, step outputs). No plan change.
+- **GitHub Changelog (26 Dec):** secret scanning added Anthropic and Baseten detectors.
+
+### FOSS alternatives: release check
+
+- **New releases since 25 Dec:** Kodus `selfhosted-2.2.17` (26 Dec 2026; also `2.2.30`), 1,769 stars, AGPLv3 upstream (GitHub license field shows NOASSERTION).
+- **Unchanged since 25 Dec:** Playwright (`v1.66.1`, Apache-2.0, 103,703 stars, pinned path for WR #10), Cypress (`v16.7.0`, MIT, 51,128 stars), OpenHands (`v1.60.0`, MIT, 96,589 stars), OpenCode (`v2.6.7`, MIT, 237,155 stars), PR-Agent (`v0.51.0`, MIT, 17,334 stars, pinned for WR #9), Kamal (`v2.13.0`, MIT, 14,834 stars), Argo CD (`v3.6.7`, Apache-2.0, 24,945 stars), Flux (`v2.10.2`, Apache-2.0, 8,884 stars), Semgrep (`v1.190.0`, LGPL-2.1, 18,567 stars), Qlty (`v0.682.1`, 3,257 stars), TruffleHog (`v3.101.0`, AGPL-3.0, 30,397 stars), Gitleaks (`v8.30.1`, MIT, 32,212 stars), Trivy (`v0.77.0`, Apache-2.0, 41,456 stars), Woodpecker CI (`v3.21.0`, Apache-2.0, 8,468 stars).
+
+### New and trending
+
+| Project | What it is | Stars | License | Note |
+| --- | --- | --- | --- | --- |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 26 MB headless browser written in Blood, with Playwright, Puppeteer, Selenium and MCP interfaces | 4,005 | MIT | `v0.1.12` (28 Dec), Product Hunt 26 Dec. Early; watch for testing use |
+| [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | Open standard for AI software factories across Claude Code, Codex and others | 853 | MIT | Up from ~98 stars on 25 Dec. Watch |
+| [DoneitP1/DepBisect](https://github.com/DoneitP1/DepBisect) | Finds which combination of Python dependency updates broke the tests | 257 | MIT | `v0.5.0` (27 Dec). Testing watch |
+| [davynaut/mcp-compat](https://github.com/davynaut/mcp-compat) | CLI and GitHub Action that checks MCP bundles for startup failures, tool schemas and breaking changes | 185 | MIT | `v0.5.0` (27 Dec). Testing watch |
+| [andreaskruszakin/Bonker](https://github.com/andreaskruszakin/Bonker) | Browser driver for AI agents and tests; runs existing Playwright tests in Chromium, WebKit and Firefox | 106 | Apache-2.0 | `v0.4.8` (27 Dec). Early; watch |
+| [divergentlabsxyz/alderson](https://github.com/divergentlabsxyz/alderson) | Self-hosted security telemetry sidecar | 259 | Custom (NOASSERTION) | `v2.0.0` (28 Dec); was ~214 stars on 25 Dec. Watch |
+
+GitHub weekly trending also shows NVIDIA/garak (LLM vulnerability scanner, Apache-2.0, 13,594 stars, latest `v0.18.0` on 4 Dec). Product Hunt (26–27 Dec): Blood Browser, T3 Code v0.1.18 (open-source app to run coding agents), Reverse API Engineer.
+
+Hacker News highlights: "Anthropic engineer confirms putting a trojan in Claude Desktop" (2,152 pts, 27 Dec; unverified social post, worth watching if Claude Desktop is used), NixOS laptop backdoor report (633 pts), Proxmox VE container-console root flaw (221 pts), OpenSSH 10.7 (253 pts), Ansible Galaxy outage over 24 hours (204 pts), Bitbucket deleting old repositories without warning (184 pts).
+
+No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.
