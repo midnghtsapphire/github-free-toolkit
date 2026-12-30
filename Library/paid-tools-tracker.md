@@ -807,3 +807,51 @@ GitHub daily trending also showed NousResearch/hermes-agent (general AI agent). 
 An official post appeared on Hacker News: Anthropic's [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), amid renewed discussion of Claude Desktop.
 
 No new WR issue: testing remains covered by WR #10 and code review by WR #9. None of today's discoveries is established enough, or distinct enough, to start another toolkit build.
+
+## Daily scan — 2026-12-30
+
+Scanned by Git-Master. Public facts only. Compared with the 29 Dec 2026 scan. Dates below are America/Denver.
+
+### Tracked tools: pricing, free tiers and API changes
+
+- **mabl, Octopus Deploy, Devin, Bito, Gitar (Sonar), SonarQube Cloud, CircleCI, cubic, GitGuardian:** No pricing, free-tier or API change found. All nine official pricing pages returned HTTP 200, and their visible text is identical to the saved 29 Dec snapshots.
+- **Changelogs:** No new release notes since 29 Dec at [Devin](https://docs.devin.ai/release-notes/overview), [CircleCI](https://circleci.com/changelog/) or the [cubic changelog](https://docs.cubic.dev/changelog) (visible text unchanged). Octopus blog and the GitHub Changelog feed are unchanged.
+- **Blog posts (informational, no pricing change):** mabl published [a permissions framework for agentic systems](https://www.mabl.com/blog) (agent identity and per-agent caps). Sonar's blog reordered its GPT-6.3 Astra evaluation (not new). GitGuardian published a [GitHub Actions security best-practices cheat sheet](https://blog.gitguardian.com/) (30 Dec 2026), useful for hardening this toolkit's workflows.
+- **Neon (not on the paid list):** pricing page now offers migration assistance and possible credits for large production migrations. No list-price change seen.
+- **Gitar:** the monthly PR review limit notice is still showing on repos; it resets in January per the bot's own comment.
+
+### FOSS alternatives: release check
+
+- **Kodus:** [selfhosted-2.2.19](https://github.com/kodustech/kodus-ai/releases/tag/selfhosted-2.2.19) (30 Dec 2026) — fixes only: whole-conversation caching on Anthropic and CI release fixes.
+- The other 14 tracked alternatives have the same latest release as on 29 Dec.
+
+| Project | Stars | License (GitHub) | Latest release |
+| --- | --- | --- | --- |
+| [microsoft/playwright](https://github.com/microsoft/playwright) | 103,889 | Apache-2.0 | `v1.66.1` (17 Dec 2026) |
+| [cypress-io/cypress](https://github.com/cypress-io/cypress) | 51,128 | MIT | `v16.7.0` (22 Dec 2026) |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,716 | MIT | `v1.60.0` (24 Dec 2026) |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 237,910 | MIT | `v2.7.0` (29 Dec 2026) |
+| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 17,363 | MIT | `v0.51.0` (30 Nov 2026) |
+| [basecamp/kamal](https://github.com/basecamp/kamal) | 14,837 | MIT | `v2.13.0` (18 Dec 2026) |
+| [argoproj/argo-cd](https://github.com/argoproj/argo-cd) | 24,938 | Apache-2.0 | `v3.6.7` (15 Dec 2026) |
+| [fluxcd/flux2](https://github.com/fluxcd/flux2) | 8,877 | Apache-2.0 | `v2.10.2` (10 Dec 2026) |
+| [semgrep/semgrep](https://github.com/semgrep/semgrep) | 18,602 | LGPL-2.1 | `v1.190.0` (17 Dec 2026) |
+| [qltysh/qlty](https://github.com/qltysh/qlty) | 3,259 | NOASSERTION | `v0.683.0` (28 Dec 2026) |
+| [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | 30,432 | AGPL-3.0 | `v3.101.0` (22 Dec 2026) |
+| [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | 32,261 | MIT | `v8.30.1` (20 Mar 2026) |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 41,509 | Apache-2.0 | `v0.77.0` (1 Dec 2026) |
+| [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) | 8,474 | Apache-2.0 | `v3.21.0` (25 Nov 2026) |
+| [kodustech/kodus-ai](https://github.com/kodustech/kodus-ai) | 1,779 | NOASSERTION | `selfhosted-2.2.19` (30 Dec 2026) |
+
+### New and trending
+
+| Project | What it is | Stars | License | Latest release | Source and assessment |
+| --- | --- | --- | --- | --- | --- |
+| [Hankaws/aperture](https://github.com/Hankaws/aperture) | Deterministic, no-LLM checks on AI agents' pull requests; flags weakened tests and says what it could not check. Runs as a GitHub Action step | 13 | MIT | `v0.58.0` (30 Dec 2026) | Show HN, 30 Dec 2026. Testing / code review; fits WR #9 as a cheap pre-review gate. Very early; watch |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous red-team hacking agent | 31,595 | Apache-2.0 | `v2.2.2` (28 Oct 2026) | GitHub daily trending. Security testing; only for systems we own. Not a replacement for a paid tool |
+| [amrutp24/toil-radar](https://github.com/amrutp24/toil-radar) | Estimates DevOps toil from git history and GitHub Actions (reverts, hotfixes, flaky CI) and ranks what to automate | 0 | MIT | `v0.6.0` (29 Dec 2026) | Show HN. Could feed the auto-heal work; very early |
+| [deskfleet/deskfleet-learning](https://github.com/deskfleet/deskfleet-learning) | Local memory for multi-bot PR reviews | 0 | MIT | `v0.1.3` (29 Dec 2026) | Show HN. Very early |
+
+Product Hunt also listed GitHub Copilot Automations for JetBrains (a GitHub feature, not a new tool), Poolside Desktop Assistant (coding agent) and git-jukebox. GitHub daily trending was dominated by agent-skill collections (cursor/plugins, mattpocock/skills, obra/superpowers, pbakaus/impeccable).
+
+No new WR issue: Aperture-style "weakened test" checks fit inside WR #9 (self-hosted PR reviewer) and WR #10 (Playwright test pack). Nothing today is ready to replace a paid tool.
