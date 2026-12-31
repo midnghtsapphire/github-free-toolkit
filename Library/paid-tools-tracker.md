@@ -751,3 +751,59 @@ GitHub weekly trending also shows NVIDIA/garak (LLM vulnerability scanner, Apach
 Hacker News highlights: "Anthropic engineer confirms putting a trojan in Claude Desktop" (2,152 pts, 27 Dec; unverified social post, worth watching if Claude Desktop is used), NixOS laptop backdoor report (633 pts), Proxmox VE container-console root flaw (221 pts), OpenSSH 10.7 (253 pts), Ansible Galaxy outage over 24 hours (204 pts), Bitbucket deleting old repositories without warning (184 pts).
 
 No new WR issue: nothing found today replaces a paid tool or adds build work beyond WRs #9 and #10.
+
+## Daily scan — 2026-12-29
+
+Scanned by Git-Master. Public facts only. Compared with the 28 Dec 2026 scan. Dates below are America/Denver.
+
+### Tracked tools: pricing, free tiers and API changes
+
+- **mabl, Octopus Deploy, Devin, Bito, Gitar (Sonar), SonarQube Cloud, CircleCI, cubic, GitGuardian:** No pricing, free-tier or API change found. All nine official pricing pages returned HTTP 200, and their visible text is identical to the saved 28 Dec snapshots. [mabl](https://www.mabl.com/pricing), [Octopus](https://octopus.com/pricing/overview/), [Devin](https://devin.ai/pricing), [Bito](https://bito.ai/pricing/), [Gitar](https://www.sonarsource.com/plans-and-pricing/gitar/), [Sonar](https://www.sonarsource.com/plans-and-pricing/), [CircleCI](https://circleci.com/pricing/), [cubic](https://www.cubic.dev/pricing-plans), [GitGuardian](https://www.gitguardian.com/pricing).
+- **Changelogs:** No new product release notes since 28 Dec found for [Devin](https://docs.devin.ai/release-notes/overview) (latest 23 Dec 2026), [CircleCI](https://circleci.com/changelog/) (unchanged), [Gitar](https://docs.gitar.ai/release-notes) (latest 21 Dec 2026), [GitGuardian](https://docs.gitguardian.com/releases/saas) (latest 24 Dec 2026), or [Bito](https://docs.bito.ai/changelog) (latest dated entry 18 Sep 2026). The [cubic changelog](https://docs.cubic.dev/changelog) showed no change to its visible text. Sonar and Octopus blogs and the GitHub Changelog feed are also unchanged since 28 Dec.
+- **Blog posts:** mabl's blog now features a [guide to using mabl with Claude Code, Cursor and Claude through MCP](https://www.mabl.com/blog/mabl-mcp-claude-code-cursor), dated 24 Dec 2026. [GitGuardian's blog](https://blog.gitguardian.com/) added an article on AWS Credential Daemon and AI agent secrets (29 Dec 2026). No pricing change was recorded alongside either post.
+- **Coverage limit:** mabl's help-center release notes returned HTTP 403, so mabl updates were checked through its blog.
+
+### FOSS alternatives: release check
+
+- **OpenCode:** [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) removes the standalone `webfetch` tool in favor of Code Mode `fetch()`, still gated by the `webfetch` permission. Custom agents that deny `execute` must allow it to fetch URLs directly.
+- **Qlty:** [v0.683.0](https://github.com/qltysh/qlty/releases/tag/v0.683.0) expands usage telemetry, including a random install ID, coding agent and plugin results. The release notes say `QLTY_TELEMETRY=off` turns off all telemetry. Set this if Qlty is used in this toolkit, which does not allow telemetry.
+- The other 13 tracked alternatives have the same latest release as on 28 Dec.
+
+| Project | Stars | License (GitHub) | Latest release |
+| --- | --- | --- | --- |
+| [microsoft/playwright](https://github.com/microsoft/playwright) | 103,812 | Apache-2.0 | `v1.66.1` (17 Dec 2026) |
+| [cypress-io/cypress](https://github.com/cypress-io/cypress) | 51,126 | MIT | `v16.7.0` (22 Dec 2026) |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 96,659 | MIT | `v1.60.0` (24 Dec 2026) |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | 237,499 | MIT | `v2.7.0` (29 Dec 2026) |
+| [The-PR-Agent/pr-agent](https://github.com/The-PR-Agent/pr-agent) | 17,345 | MIT | `v0.51.0` (30 Nov 2026) |
+| [basecamp/kamal](https://github.com/basecamp/kamal) | 14,833 | MIT | `v2.13.0` (18 Dec 2026) |
+| [argoproj/argo-cd](https://github.com/argoproj/argo-cd) | 24,947 | Apache-2.0 | `v3.6.7` (15 Dec 2026) |
+| [fluxcd/flux2](https://github.com/fluxcd/flux2) | 8,884 | Apache-2.0 | `v2.10.2` (10 Dec 2026) |
+| [semgrep/semgrep](https://github.com/semgrep/semgrep) | 18,590 | LGPL-2.1 | `v1.190.0` (17 Dec 2026) |
+| [qltysh/qlty](https://github.com/qltysh/qlty) | 3,258 | NOASSERTION | `v0.683.0` (28 Dec 2026) |
+| [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | 30,416 | AGPL-3.0 | `v3.101.0` (22 Dec 2026) |
+| [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | 32,238 | MIT | `v8.30.1` (20 Mar 2026) |
+| [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 41,490 | Apache-2.0 | `v0.77.0` (1 Dec 2026) |
+| [woodpecker-ci/woodpecker](https://github.com/woodpecker-ci/woodpecker) | 8,472 | Apache-2.0 | `v3.21.0` (25 Nov 2026) |
+| [kodustech/kodus-ai](https://github.com/kodustech/kodus-ai) | 1,777 | NOASSERTION | `selfhosted-2.2.17` (26 Dec 2026) |
+
+GitHub does not identify a specific license (NOASSERTION) for Kodus or Qlty. Kodus was previously recorded here as AGPLv3 upstream.
+
+### New and trending
+
+| Project | What it is | Stars | License | Latest release | Source and assessment |
+| --- | --- | --- | --- | --- | --- |
+| [Sequester-AG/twinjar](https://github.com/Sequester-AG/twinjar) | Tests a website as several signed-in users at once using a local AI agent | 56 | Apache-2.0 | `v0.2.0` (28 Dec 2026) | New GitHub repo. Testing; watch. Very early |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | Lightweight Android emulator; upstream describes 50 MB of RAM use and Android 11 support | 1,730 | PolyForm Noncommercial 1.0.0 | `v0.11.5` (29 Dec 2026) | New GitHub repo. Possible mobile testing; not a FOSS replacement, because business use needs a paid license |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Computer-use agent and CLI for desktop, browser and terminal workflows on isolated targets | 14,351 | Apache-2.0 | `v0.0.2` prerelease (22 Dec 2026) | Product Hunt launch 28 Dec 2026. Worth evaluating later for exploratory testing |
+| [HHAKOBIAN/claudus](https://github.com/HHAKOBIAN/claudus) | Code editor and GUI for Claude Code; shows changes and runs several agents | 296 | MIT | `v0.1.10` (29 Dec 2026) | New GitHub repo. AI coding agents; watch |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | Self-hosted Git hosting, code review, packages and CI/CD | 59,916 | MIT | `v29.0.0` (28 Dec 2026) | Hacker News, 28 Dec 2026. Established, but no current need to move hosting |
+| [lukasschwab/glint](https://github.com/lukasschwab/glint) | Go-defined metalinter, presented as an alternative to golangci-lint | 10 | MIT | `v1.0.5` (28 Dec 2026) | Show HN, 28 Dec 2026. Narrow Go-only use |
+| [rohandhar6824-debug/pinmcp](https://github.com/rohandhar6824-debug/pinmcp) | Local SHA-256 lockfile, security scanner and stdio proxy for MCP, per its launch post | 1 | MIT | `v0.1.1` (28 Dec 2026) | Show HN, 28 Dec 2026. Security scanning; very early |
+| [skill-hub-xyz/autopilot-oss](https://github.com/skill-hub-xyz/autopilot-oss) | Self-hosted agents that take tickets to deployment, with human approval | 4 | MIT | `v0.1.0` (16 Dec 2026) | Show HN, 28 Dec 2026. Coding agents and deployment; very early |
+
+GitHub daily trending also showed NousResearch/hermes-agent (general AI agent). Product Hunt also listed Latte (queues Claude Code tasks), Step Code (StepFun coding agent), Stint Browser (headless Rust browser) and Cloudy (Cloudflare Workers in the Mac menu bar).
+
+An official post appeared on Hacker News: Anthropic's [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), amid renewed discussion of Claude Desktop.
+
+No new WR issue: testing remains covered by WR #10 and code review by WR #9. None of today's discoveries is established enough, or distinct enough, to start another toolkit build.

@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-29 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 29 December 2026 section to `Library/paid-tools-tracker.md`: no pricing, free-tier or API change found at the nine tracked tools; OpenCode `v2.7.0` (removes standalone `webfetch` tool); Qlty `v0.683.0` (expanded telemetry); new watch-list projects including `twinjar`, `tinydroid` (noncommercial license), `NVIDIA/NOCA` and `claudus`. No amounts or account details.
+
 ## 2026-12-28 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 28 December 2026 section to `Library/paid-tools-tracker.md`: no list-price or free-tier change at the nine tracked tools; wording and offer notes for mabl (pricing page rewritten, same annual credit plan and 14-day trial), Devin (limited-time "Free with ChatGPT" offer), GitGuardian (two features marked add-on), SonarQube Cloud (SCA note now names Team and Enterprise) and Octopus (renewal wording); Devin 23 Dec release notes; GitHub Changelog 26 Dec (Anthropic and Baseten secret-scanning detectors); Kodus `selfhosted-2.2.17`; watch-list additions `blood-browser`, `DepBisect`, `mcp-compat` and `Bonker`. No amounts or account details.
