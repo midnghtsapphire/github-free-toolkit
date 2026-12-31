@@ -2,6 +2,28 @@
 
 Play-by-play record per revvel-standards. Append-only. Newest first.
 
+## 2026-12-30 — Git-Master session — Daily dev-tools scan
+
+- **Actor:** Git-Master (GitHub orchestrator)
+- **Requested by:** Audrey Evans, standing daily dev-tools scout routine
+- **Role:** executed
+- **Files:** `Library/paid-tools-tracker.md`, `CHANGELOG.md`, `LEDGER.md`
+- **What was done:** Compared all nine official pricing pages with the saved 29 December snapshots (no change); checked vendor changelogs and blogs, latest releases of the 15 tracked FOSS alternatives, GitHub daily trending, Product Hunt and Show HN. Appended a dated public-only section and retained all earlier content.
+- **Decisions:** PR #31 (29 Dec) is still open and unmerged. Created `daily/2026-12-30` from `daily/2026-12-29` and branched `git-master/devtools-scan-2026-12-30` from `git-master/devtools-scan-2026-12-29` so the append-only files do not conflict; this PR therefore also carries the 29 Dec commit. No new WR issue; WRs #9 and #10 cover the relevant work.
+- **Verification:** Diff contains only additions; added text reviewed for private amounts, account details and secrets.
+- **Open / handoff:** Today's PR awaits review and merge into `daily/2026-12-30`. Not self-merged.
+
+## 2026-12-29 — Git-Master session — Daily dev-tools scan
+
+- **Actor:** Git-Master (GitHub orchestrator)
+- **Requested by:** Audrey Evans, standing daily dev-tools scout routine
+- **Role:** executed
+- **Files:** `Library/paid-tools-tracker.md`, `CHANGELOG.md`, `LEDGER.md`
+- **What was done:** Compared all nine official pricing pages with the saved 28 December snapshots; checked vendor changelogs and blogs, GitHub releases, GitHub search and daily trending, Product Hunt, and Hacker News / Show HN. Verified recorded project statistics against GitHub. Appended a dated public-only section and retained all earlier content.
+- **Decisions:** PR #30 (`git-master/devtools-scan-2026-12-28` -> `daily/2026-12-28`) is merged. Created `daily/2026-12-29` from `daily/2026-12-28` because `main` does not contain `Library/paid-tools-tracker.md`; creating from `main` would lose the tracker history. Branched `git-master/devtools-scan-2026-12-29` from `daily/2026-12-29`. No new WR issue; WRs #9 and #10 cover the relevant work.
+- **Verification:** Checked that the diff contains only additions and reviewed added text for private amounts, account details and secrets.
+- **Open / handoff:** Today's PR awaits review and merge into `daily/2026-12-29`. Not self-merged. WRs #9 and #10 remain open.
+
 ## 2026-12-28 — Git-Master session — Daily dev-tools scan
 
 - **Actor:** Git-Master (GitHub orchestrator)
