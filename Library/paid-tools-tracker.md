@@ -855,3 +855,37 @@ Scanned by Git-Master. Public facts only. Compared with the 29 Dec 2026 scan. Da
 Product Hunt also listed GitHub Copilot Automations for JetBrains (a GitHub feature, not a new tool), Poolside Desktop Assistant (coding agent) and git-jukebox. GitHub daily trending was dominated by agent-skill collections (cursor/plugins, mattpocock/skills, obra/superpowers, pbakaus/impeccable).
 
 No new WR issue: Aperture-style "weakened test" checks fit inside WR #9 (self-hosted PR reviewer) and WR #10 (Playwright test pack). Nothing today is ready to replace a paid tool.
+
+
+## Daily scan — 2026-12-31
+
+Scanned by Git-Master. Public facts only. Compared with the 30 Dec 2026 scan. Dates below are America/Denver.
+
+### Tracked tools: pricing, free tiers and API changes
+
+- **mabl, Octopus Deploy, Devin, Bito, Gitar (Sonar), SonarQube Cloud, CircleCI, cubic, GitGuardian:** No public pricing, free-tier or API change found. All nine official pricing pages returned HTTP 200 and their visible text is identical to the 30 Dec snapshots.
+- **CircleCI (account note, no amounts):** new Performance-plan welcome emails and a new month-to-month Performance subscription receipt arrived on 30–31 Dec. Details are kept off this public repo; Audrey has been told privately.
+- **Vercel (account note, no amounts):** a Pro renewal plus two back-billed usage receipts (mostly Build CPU Minutes for Jun–Aug 2026) arrived on 30 Dec. Build minutes are the cost driver; moving heavy builds to local runners or free CI would cut this.
+- **Devin release notes (features, no pricing change):** [25, 28 and 30 Dec entries](https://docs.devin.ai/release-notes/overview) — 1 GB attachments, Devin Review line history and redesigned settings, uncapped Red Teaming scope and bulk fix retests, multi-role members, TOTP setup helper, unified notification settings.
+- **GitGuardian blog:** [API key rotation best practices](https://blog.gitguardian.com/) (31 Dec 2026) — relevant to the fleet's key-cleanup work.
+- **Changelogs unchanged:** CircleCI, cubic, Octopus blog, Sonar blog, mabl blog and the GitHub Changelog feed.
+- **Gitar:** the monthly PR review limit notice is still posting on repos; it resets in January.
+
+### FOSS alternatives: release check
+
+All 15 tracked alternatives have the same latest release as on 30 Dec (see the 30 Dec table; star counts moved by small amounts only, e.g. Playwright 104,034, opencode 238,245, Semgrep 18,621).
+
+### New and trending (last day)
+
+| Project | Area | Stars | License | Latest release | Note |
+| --- | --- | --- | --- | --- | --- |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Security testing (AI pentester) | 55,845 | AGPL-3.0 | `v3.7.1` (30 Dec 2026) | Reads source, finds attack vectors and runs real exploits against web apps and APIs. GitHub trending today. Closest FOSS match to Devin's paid Red Teaming feature. |
+| [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | Orchestration for agents and background jobs | 8,666 | MIT | `v0.123.4` (7 Dec 2026) | Durable workflows; a possible engine for running fleet jobs locally instead of paid CI minutes. |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Agent skills for engineers | 363,325 | MIT | `v1.3.2` (29 Oct 2026) | Trending again; already on the watch list. |
+
+- **Product Hunt (closed or unknown license, watch only):** 0security (open-source AI agents that find and fix security holes; repo to confirm), GitHub Copilot Automations for JetBrains (scheduled AI coding tasks), Tesser (cloud machine per coding agent/worktree), Outpost (build-machine security), Left on README (coding-agent cost tracking), Anvil (train open models with coding agents).
+- **Show HN:** Proxmox-GitOps (LXC infrastructure automation for Proxmox VE) — relevant to running everything on Audrey's own hardware.
+
+### Build ideas
+
+- No new WR opened. Shannon fits the existing security-scanning WR scope; WRs #9 and #10 remain the open build items.

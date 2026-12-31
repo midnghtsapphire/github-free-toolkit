@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2026-12-31 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 31 December 2026 section to `Library/paid-tools-tracker.md`: no public pricing, free-tier or API change at the nine tracked tools; private account notes for CircleCI and Vercel (no amounts); Devin 25–30 Dec release notes; GitGuardian key-rotation guide; watch-list additions Shannon (AI pentester) and Hatchet. No amounts or account details.
+
 ## 2026-12-30 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 30 December 2026 section to `Library/paid-tools-tracker.md`: no pricing, free-tier or API change at the nine tracked tools; Kodus `selfhosted-2.2.19` (fixes only); vendor blog notes (mabl agent permissions, GitGuardian GitHub Actions cheat sheet); watch-list additions `aperture`, `Decepticon`, `toil-radar` and `deskfleet-learning`. No amounts or account details.
