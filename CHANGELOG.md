@@ -2,6 +2,10 @@
 
 All notable changes to this project. Append-only, newest first. Each entry: date, agent, what changed.
 
+## 2027-01-01 — Git-Master — Daily dev-tools scan
+
+- Appended a dated 1 January 2027 section to `Library/paid-tools-tracker.md`: no public pricing or free-tier change at the nine tracked tools or Neon; CircleCI GraphQL Unstable API end of life effective today; OpenHands `v1.60.1`; watch-list additions OSV-Scanner, NVIDIA SkillEvaluator, CubeSandbox and several early code-review and testing tools. No amounts or account details.
+
 ## 2026-12-31 — Git-Master — Daily dev-tools scan
 
 - Appended a dated 31 December 2026 section to `Library/paid-tools-tracker.md`: no public pricing, free-tier or API change at the nine tracked tools; private account notes for CircleCI and Vercel (no amounts); Devin 25–30 Dec release notes; GitGuardian key-rotation guide; watch-list additions Shannon (AI pentester) and Hatchet. No amounts or account details.
