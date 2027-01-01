@@ -889,3 +889,40 @@ All 15 tracked alternatives have the same latest release as on 30 Dec (see the 3
 ### Build ideas
 
 - No new WR opened. Shannon fits the existing security-scanning WR scope; WRs #9 and #10 remain the open build items.
+
+
+## Daily scan — 2027-01-01
+
+Scanned by Git-Master. Public facts only. Compared with the 31 Dec 2026 scan. Dates below are America/Denver.
+
+### Tracked tools: pricing, free tiers and API changes
+
+- **mabl, Octopus Deploy, Devin, Bito, Gitar (Sonar), SonarQube Cloud, CircleCI, cubic, GitGuardian:** No public pricing or free-tier change found. All nine official pricing pages returned HTTP 200 and their visible text is identical to the 31 Dec snapshots.
+- **Neon (also tracked):** pricing page unchanged since 31 Dec; no new changelog entry since the previous check.
+- **CircleCI API (previously announced change taking effect today):** the [GraphQL Unstable API](https://circleci.com/changelog/deprecation-of-graphql-unstable-api-january-1st-2027/) reaches end of life on 1 Jan 2027 (announced 3 Sep 2026). Cloud integrations using `https://circleci.com/graphql-unstable` must move to the [CircleCI V3 REST API](https://circleci.com/docs/api/v3/), and CircleCI CLI v0 users must upgrade to v1. CircleCI Server is not affected. No use of this endpoint was found in this repository or in GitHub code search across the owner's indexed repositories.
+- **Changelogs unchanged:** CircleCI, Devin release notes, Octopus blog, Sonar blog, mabl blog, GitGuardian blog and the GitHub Changelog feed show no new visible entries. The cubic changelog differs only in embedded page data, with no new visible entry.
+
+### FOSS alternatives: release check
+
+- **[OpenHands](https://github.com/OpenHands/OpenHands/releases/tag/v1.60.1):** 96,828 stars, MIT; `v1.60.0` → `v1.60.1` (31 Dec 2026). Bug fixes and maintenance only.
+- The other 14 tracked alternatives have the same latest release as on 31 Dec (including Woodpecker CI `v3.21.0` and Kodus `selfhosted-2.2.19`).
+
+### New and trending (last day)
+
+| Project | Area | Stars | License | Latest release | Note |
+| --- | --- | --- | --- | --- | --- |
+| [google/osv-scanner](https://github.com/google/osv-scanner) | Dependency security scanning | 12,465 | Apache-2.0 | `v2.8.1` (21 Dec 2026) | GitHub trending today. Scans dependencies against OSV data; a free option alongside Trivy for the dependency checks in paid security tools. |
+| [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | Evaluation of AI agent skills | 5,568 | Apache-2.0 | `v1.5.0` (15 Dec 2026) | GitHub trending today. Quality gates, security scanning, harness compatibility and semantic overlap checks for agent skills and plugins. |
+| [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) | Sandboxes for AI agents | 13,800 | Not identified by GitHub | `v0.9.1` (22 Dec 2026) | Open-source sandbox platform for running agents; Tencent previewed Cube Sandbox 1.0 on 31 Dec 2026. Check the license before adoption. |
+| [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | AI coding agents and review | 1,610 | MIT | `v1.34.0` (1 Jan 2027) | Already on the watch list; new releases since 31 Dec. One agent builds, another reviews, and a person approves risky steps. |
+| [eamodio/code-review-skill](https://github.com/eamodio/code-review-skill) | Code review | 38 | MIT | No release | New on 31 Dec 2026. Multi-angle code-review skill for agents. |
+| [PinJinx/FreBot](https://github.com/PinJinx/FreBot) | Code review | 5 | Apache-2.0 | `v0.1.1` (1 Jan 2027) | Local-first AI PR reviewer that tests changes in isolated worktrees, using its own or local models. Too new to adopt. |
+| [Devesh-Yadav10/SuiteSentry](https://github.com/Devesh-Yadav10/SuiteSentry) | Testing | 3 | MIT | `v0.2.0` (1 Jan 2027) | Offline CLI that detects missing and newly skipped tests across JUnit XML shards even when CI stays green. |
+
+- **Product Hunt (watch only):** Graphify (shared context for teams and AI coding agents), StarVessel (coding agent that shows what went into each model request), Lucebox (run coding agents on a local machine), VM Bridge (cloud VMs for agents that sleep when idle), Hum (communication between agents).
+- **Show HN:** [SilentDiff](https://github.com/cozec/silentdiff) (1 star, MIT, no release) audits an AI coding agent's changes against the request; [Delvy](https://github.com/anshghone44-dotcom/Delvy-demo) gates test integrity and review before agent PRs. Both are early watch items.
+- **Hacker News:** a [Codex issue](https://github.com/openai/codex/issues/71902) alleges that Codex Desktop sends raw Git diffs to analytics even with analytics disabled. This is a user report, not independently verified here.
+
+### Build ideas
+
+- No new WR opened. The new code-review tools fit WR #9, and the test-integrity tools relate to WR #10. No new FOSS project found today is a reason to switch away from a paid tool.
